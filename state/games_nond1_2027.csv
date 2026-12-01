@@ -361,3 +361,8 @@ game_id,season,date,home_id,away_id,home_name,away_name,home_pts,away_pts,neutra
 401928842,2027,2026-11-29,2309,556,Kent State,Malone,93.0,51.0,False,False,
 401926754,2027,2026-11-29,2535,2932,Samford,Point,108.0,63.0,False,False,
 401925665,2027,2026-11-29,2011,2028,Alabama St,UA Monticello,72.0,60.0,False,False,
+401925100,2027,2026-11-30,357,2903,Texas A&M-CC,SW Adventist,79.0,36.0,False,False,
+401925633,2027,2026-11-30,2154,3164,Coppin St,Central Penn,106.0,27.0,False,False,
+401921267,2027,2026-11-30,2352,173,Loyola MD,Hartwick,62.0,54.0,False,False,
+401929596,2027,2026-11-30,2377,3134,McNeese,Champ Chrstn,86.0,64.0,False,False,
+401921010,2027,2026-11-30,140,596,Kansas City,Peru State,102.0,57.0,False,False,
