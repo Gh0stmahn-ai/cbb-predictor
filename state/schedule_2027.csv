@@ -1357,8 +1357,8 @@ game_id,date,start,home_id,away_id,home_name,away_name,neutral,conf_game,notes,s
 401917554,2026-12-01,2026-12-02T02:30Z,2608,2275,Saint Mary's,Hofstra,False,False,,2,pre,,,Moraga,CA
 401921875,2026-12-01,2026-12-02T03:00Z,26,2483,UCLA,Oregon,False,True,,2,pre,,,Los Angeles,CA
 401917553,2026-12-01,2026-12-02T03:00Z,2547,2450,Seattle U,Norfolk St,False,False,,2,pre,,,Seattle,WA
-401912233,2026-12-02,2026-12-02T16:00Z,349,2378,Army,UMBC,False,False,,2,in,,,West Point,NY
-401918989,2026-12-02,2026-12-02T17:00Z,235,2296,Memphis,Jackson St,False,False,,2,pre,,,Memphis,TN
+401912233,2026-12-02,2026-12-02T16:00Z,349,2378,Army,UMBC,False,False,,2,post,58.0,72.0,West Point,NY
+401918989,2026-12-02,2026-12-02T17:00Z,235,2296,Memphis,Jackson St,False,False,,2,in,,,Memphis,TN
 401920359,2026-12-02,2026-12-02T23:00Z,160,108,New Hampshire,Harvard,False,False,,2,pre,,,Durham,NH
 401921877,2026-12-02,2026-12-02T23:30Z,127,135,Michigan St,Minnesota,False,True,,2,pre,,,East Lansing,MI
 401925842,2026-12-02,2026-12-02T23:30Z,2619,2379,Stony Brook,MD Eastern,False,False,,2,pre,,,Stony Brook,NY
