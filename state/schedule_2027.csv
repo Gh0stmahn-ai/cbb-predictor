@@ -1669,8 +1669,8 @@ game_id,date,start,home_id,away_id,home_name,away_name,neutral,conf_game,notes,s
 401923326,2026-12-09,2026-12-09T16:00Z,2529,2349,Sacred Heart,UMass Lowell,False,False,,2,pre,,,Fairfield,CT
 401925951,2026-12-09,2026-12-09T19:00Z,2692,265,Weber St,Washington St,False,False,,2,pre,,,Ogden,UT
 401926230,2026-12-09,2026-12-09T21:00Z,2172,2534,Denver,Sam Houston,True,False,,2,pre,,,Kansas City,MO
-401921034,2026-12-09,2026-12-09T23:00Z,2747,290,Wofford,GA Southern,False,False,,2,pre,,,Spartanburg,SC
 401909712,2026-12-09,2026-12-09T23:00Z,221,277,Pitt,West Virginia,True,False,Backyard Basketball Classic,2,pre,,,Pittsburgh,PA
+401921034,2026-12-09,2026-12-09T23:00Z,2747,290,Wofford,GA Southern,False,False,,2,pre,,,Spartanburg,SC
 401921887,2026-12-09,2026-12-09T23:30Z,164,130,Rutgers,Michigan,False,True,,2,pre,,,Piscataway,NJ
 401921013,2026-12-09,2026-12-09T23:30Z,140,2197,Kansas City,E Illinois,False,False,,2,pre,,,Kansas City,MO
 401909519,2026-12-09,2026-12-09T23:30Z,46,2520,Georgetown,Rider,False,False,,2,pre,,,Washington,DC
