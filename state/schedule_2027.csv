@@ -1444,8 +1444,8 @@ game_id,date,start,home_id,away_id,home_name,away_name,neutral,conf_game,notes,s
 401917374,2026-12-03,2026-12-04T03:00Z,2239,16,Fullerton,Sacramento St,False,True,,2,pre,,,Fullerton,CA
 401913416,2026-12-03,2026-12-04T03:00Z,2502,331,Portland St,E Washington,False,True,,2,pre,,,Portland,OR
 401917377,2026-12-03,2026-12-04T03:30Z,28,2856,UC San Diego,CA Baptist,False,True,,2,pre,,,San Diego,CA
-401911708,2026-12-04,2026-12-04T22:00Z,2634,2755,Tennessee St,Grambling,True,False,Chris Paul HBCU Classic,2,pre,,,Washington,DC
 401924706,2026-12-04,2026-12-04T23:00Z,2441,171,New Haven,Columbia,False,False,,2,pre,,,West Haven,CT
+401911708,2026-12-04,2026-12-04T23:00Z,2634,2755,Tennessee St,Grambling,True,False,Chris Paul HBCU Classic,2,pre,,,Washington,DC
 401911314,2026-12-04,2026-12-04T23:00Z,2803,225,Bryant,Brown,False,False,,2,pre,,,Smithfield,RI
 401920925,2026-12-04,2026-12-04T23:30Z,315,116,Niagara,Mount St Marys,False,True,,2,pre,,,Niagara Falls,NY
 401913532,2026-12-04,2026-12-05T00:00Z,356,41,Illinois,UConn,True,False,Bad Boy Mowers Series,2,pre,,,Chicago,IL
@@ -1499,7 +1499,7 @@ game_id,date,start,home_id,away_id,home_name,away_name,neutral,conf_game,notes,s
 401919739,2026-12-05,2026-12-05T19:00Z,2130,2287,Chicago St,Illinois St,False,False,,2,pre,,,Chicago,IL
 401919212,2026-12-05,2026-12-05T19:00Z,2870,325,Purdue FW,Cleveland St,False,True,,2,pre,,,Fort Wayne,IN
 401919211,2026-12-05,2026-12-05T19:00Z,85,2473,IU Indy,Oakland,False,True,,2,pre,,,Indianapolis,IN
-401919209,2026-12-05,2026-12-05T19:00Z,2739,2750,Green Bay,Wright St,False,True,,2,pre,,,Ashwaubenon,WI
+401919209,2026-12-05,2026-12-05T19:00Z,2739,2750,Green Bay,Wright St,False,True,,2,pre,,,Green Bay,WI
 401919051,2026-12-05,2026-12-05T19:00Z,87,2628,Notre Dame,TCU,False,False,,2,pre,,,South Bend,IN
 401918981,2026-12-05,2026-12-05T19:00Z,151,2515,East Carolina,Radford,False,False,,2,pre,,,Greenville,NC
 401911944,2026-12-05,2026-12-05T19:00Z,2433,2247,UL Monroe,Georgia St,False,True,,2,pre,,,Monroe,LA
