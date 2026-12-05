@@ -1726,8 +1726,8 @@ game_id,date,start,home_id,away_id,home_name,away_name,neutral,conf_game,notes,s
 401911710,2026-12-11,2026-12-12T00:00Z,2710,2634,W Illinois,Tennessee St,False,True,,2,pre,,,Macomb,IL
 401927355,2026-12-11,2026-12-12T00:30Z,2181,2428,Drake,NC Central,False,False,,2,pre,,,Des Moines,IA
 401906856,2026-12-11,2026-12-12T01:00Z,2509,2633,Purdue,Tennessee,False,False,,2,pre,,,West Lafayette,IN
-401911402,2026-12-11,2026-12-12T01:00Z,235,2253,Memphis,Grand Canyon,False,False,,2,pre,,,Memphis,TN
 401924923,2026-12-11,2026-12-12T01:00Z,36,2751,Colorado St,Wyoming,False,False,,2,pre,,,Fort Collins,CO
+401911402,2026-12-11,2026-12-12T01:00Z,235,2253,Memphis,Grand Canyon,False,False,,2,pre,,,Memphis,TN
 401909803,2026-12-11,2026-12-12T01:30Z,2306,2724,Kansas St,Wichita St,True,False,Wildcat Classic,2,pre,,,Kansas City,MO
 401925016,2026-12-11,2026-12-12T02:30Z,204,2320,Oregon St,Lamar,False,False,,2,pre,,,Corvallis,OR
 401917566,2026-12-11,2026-12-12T02:30Z,301,2504,San Diego,Prairie View,False,False,,2,pre,,,San Diego,CA
