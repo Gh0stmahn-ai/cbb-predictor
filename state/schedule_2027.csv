@@ -1462,75 +1462,75 @@ game_id,date,start,home_id,away_id,home_name,away_name,neutral,conf_game,notes,s
 401921099,2026-12-04,2026-12-05T01:00Z,242,2534,Rice,Sam Houston,False,False,,2,pre,,,Houston,TX
 401925899,2026-12-04,2026-12-05T01:30Z,2450,50,Norfolk St,Florida A&M,True,False,Chris Paul HBCU Classic,2,pre,,,Washington,DC
 401917557,2026-12-04,2026-12-05T03:00Z,2351,62,LMU,Hawai'i,False,False,,2,pre,,,Los Angeles,CA
-401909745,2026-12-05,2026-12-05T17:00Z,2599,12,St John's,Arizona,False,False,Hall of Fame Series - New York City,2,pre,,,New York,NY
-401918951,2026-12-05,2026-12-05T17:00Z,130,97,Michigan,Louisville,True,False,,2,pre,,,Detroit,MI
-401909754,2026-12-05,2026-12-05T17:00Z,239,235,Baylor,Memphis,False,False,,2,pre,,,Waco,TX
-401909700,2026-12-05,2026-12-05T17:00Z,52,2168,Florida St,Dayton,False,False,,2,pre,,,Tallahassee,FL
-401909538,2026-12-05,2026-12-05T17:00Z,227,2507,Rhode Island,Providence,False,False,,2,pre,,,Kingston,RI
-401906809,2026-12-05,2026-12-05T17:00Z,201,9,Oklahoma,Arizona St,True,False,,2,pre,,,Tulsa,OK
-401911265,2026-12-05,2026-12-05T17:30Z,179,2226,St Bonaventure,FAU,False,False,,2,pre,,,Saint Bonaventure,NY
-401909497,2026-12-05,2026-12-05T18:00Z,156,158,Creighton,Nebraska,False,False,,2,pre,,,Omaha,NE
-401923308,2026-12-05,2026-12-05T18:00Z,311,2619,Maine,Stony Brook,False,False,,2,pre,,,Orono,ME
-401921805,2026-12-05,2026-12-05T18:00Z,96,2026,Kentucky,App State,False,False,,2,pre,,,Lexington,KY
-401919852,2026-12-05,2026-12-05T18:00Z,284,107,Stonehill,Holy Cross,False,False,,2,pre,,,South Easton,MA
-401919213,2026-12-05,2026-12-05T18:00Z,2523,2754,Robert Morris,Youngstown St,False,True,,2,pre,,,Moon Township,PA
-401919210,2026-12-05,2026-12-05T18:00Z,2174,94,Detroit Mercy,N Kentucky,False,True,,2,pre,,,Detroit,MI
-401911821,2026-12-05,2026-12-05T18:00Z,2678,2193,VMI,ETSU,False,True,,2,pre,,,Lexington,VA
-401911820,2026-12-05,2026-12-05T18:00Z,2717,2643,W Carolina,The Citadel,False,True,,2,pre,,,Cullowhee,NC
-401911397,2026-12-05,2026-12-05T18:00Z,2241,2511,Gardner-Webb,Queens,False,False,,2,pre,,,Boiling Springs,NC
-401911041,2026-12-05,2026-12-05T18:00Z,2050,2199,Ball State,E Michigan,False,True,,2,pre,,,Muncie,IN
-401921812,2026-12-05,2026-12-05T19:00Z,99,2275,LSU,Hofstra,False,False,,2,pre,,,Baton Rouge,LA
-401929278,2026-12-05,2026-12-05T19:00Z,2182,2325,Drexel,La Salle,False,False,Big 5 Classic - Fifth Place Game,2,pre,,,Philadelphia,PA
-401929041,2026-12-05,2026-12-05T19:00Z,2815,2437,Lindenwood,Omaha,False,False,,2,pre,,,Saint Charles,MO
-401927370,2026-12-05,2026-12-05T19:00Z,339,98,Evansville,Western KY,False,False,,2,pre,,,Evansville,IN
-401926759,2026-12-05,2026-12-05T19:00Z,2329,2405,Lehigh,Monmouth,False,False,,2,pre,,,Bethlehem,PA
-401922286,2026-12-05,2026-12-05T19:00Z,2428,2908,NC Central,SC Upstate,False,False,,2,pre,,,Durham,NC
-401921160,2026-12-05,2026-12-05T19:00Z,2379,2448,MD Eastern,NC A&T,False,False,,2,pre,,,Princess Anne,MD
-401921109,2026-12-05,2026-12-05T19:00Z,91,2197,Bellarmine,E Illinois,False,False,,2,pre,,,Louisville,KY
-401921089,2026-12-05,2026-12-05T19:00Z,2169,2378,Delaware St,UMBC,False,False,,2,pre,,,Dover,DE
-401920967,2026-12-05,2026-12-05T19:00Z,2413,2506,Morehead St,Presbyterian,False,False,,2,pre,,,Morehead,KY
-401920908,2026-12-05,2026-12-05T19:00Z,48,43,Delaware,Yale,False,False,,2,pre,,,Newark,DE
-401920851,2026-12-05,2026-12-05T19:00Z,2083,2900,Bucknell,St Thomas,False,False,,2,pre,,,Lewisburg,PA
-401920820,2026-12-05,2026-12-05T19:00Z,2545,2916,SE Louisiana,Incarnate Word,False,True,,2,pre,,,Hammond,LA
-401920777,2026-12-05,2026-12-05T19:00Z,2142,172,Colgate,Cornell,False,False,,2,pre,,,Hamilton,NY
-401920744,2026-12-05,2026-12-05T19:00Z,2097,2450,Campbell,Norfolk St,False,False,,2,pre,,,Buies Creek,NC
-401919831,2026-12-05,2026-12-05T19:00Z,2415,2385,Morgan St,Mercyhurst,False,False,,2,pre,,,Baltimore,MD
-401919811,2026-12-05,2026-12-05T19:00Z,45,112358,G Washington,Long Island,False,False,,2,pre,,,Washington,DC
-401919739,2026-12-05,2026-12-05T19:00Z,2130,2287,Chicago St,Illinois St,False,False,,2,pre,,,Chicago,IL
-401919212,2026-12-05,2026-12-05T19:00Z,2870,325,Purdue FW,Cleveland St,False,True,,2,pre,,,Fort Wayne,IN
-401919211,2026-12-05,2026-12-05T19:00Z,85,2473,IU Indy,Oakland,False,True,,2,pre,,,Indianapolis,IN
-401919209,2026-12-05,2026-12-05T19:00Z,2739,2750,Green Bay,Wright St,False,True,,2,pre,,,Green Bay,WI
-401919051,2026-12-05,2026-12-05T19:00Z,87,2628,Notre Dame,TCU,False,False,,2,pre,,,South Bend,IN
-401918981,2026-12-05,2026-12-05T19:00Z,151,2515,East Carolina,Radford,False,False,,2,pre,,,Greenville,NC
-401911944,2026-12-05,2026-12-05T19:00Z,2433,2247,UL Monroe,Georgia St,False,True,,2,pre,,,Monroe,LA
-401911822,2026-12-05,2026-12-05T19:00Z,2430,231,UNC Greensboro,Furman,False,True,,2,pre,,,Greensboro,NC
-401911244,2026-12-05,2026-12-05T19:00Z,295,257,Old Dominion,Richmond,False,False,,2,pre,,,Norfolk,VA
-401911040,2026-12-05,2026-12-05T19:00Z,189,2711,Bowling Green,W Michigan,False,True,,2,pre,,,Bowling Green,OH
-401909529,2026-12-05,2026-12-05T19:00Z,269,275,Marquette,Wisconsin,False,False,,2,pre,,,Milwaukee,WI
-401924899,2026-12-05,2026-12-05T19:15Z,167,166,New Mexico,New Mexico St,False,False,,2,pre,,,Albuquerque,NM
-401925758,2026-12-05,2026-12-05T19:30Z,127,2181,Michigan St,Drake,False,False,,2,pre,,,East Lansing,MI
-401928362,2026-12-05,2026-12-05T19:30Z,278,2582,Fresno St,Southern,False,False,,2,pre,,,Fresno,CA
-401909711,2026-12-05,2026-12-05T20:00Z,221,2627,Pitt,Tarleton St,False,False,,2,pre,,,Pittsburgh,PA
-401929621,2026-12-05,2026-12-05T20:00Z,6,2636,South Alabama,UTSA,False,False,,2,pre,,,Mobile,AL
-401925712,2026-12-05,2026-12-05T20:00Z,324,2737,Coastal,Winthrop,False,False,,2,pre,,,Conway,SC
-401921760,2026-12-05,2026-12-05T20:00Z,254,264,Utah,Washington,False,False,,2,pre,,,Salt Lake City,UT
-401920881,2026-12-05,2026-12-05T20:00Z,294,2229,Jacksonville,FIU,False,False,,2,pre,,,Jacksonville,FL
-401919208,2026-12-05,2026-12-05T20:00Z,2459,270,N Illinois,Milwaukee,False,True,,2,pre,,,Dekalb,IL
-401911043,2026-12-05,2026-12-05T20:00Z,2117,195,C Michigan,Ohio,False,True,,2,pre,,,Mount Pleasant,MI
-401917558,2026-12-05,2026-12-05T20:15Z,197,2608,Oklahoma St,Saint Mary's,False,False,,2,pre,,,Stillwater,OK
-401920738,2026-12-05,2026-12-05T21:00Z,252,77,BYU,Northwestern,True,False,Bad Boy Mowers Series,2,pre,,,Salt Lake City,UT
-401921880,2026-12-05,2026-12-05T21:00Z,2483,30,Oregon,USC,False,True,,2,pre,,,Eugene,OR
-401929374,2026-12-05,2026-12-05T21:00Z,8,198,Arkansas,Oral Roberts,True,False,,2,pre,,,North Little Rock,AR
-401926147,2026-12-05,2026-12-05T21:00Z,2565,2172,SIUE,Denver,False,False,,2,pre,,,Edwardsville,IL
-401925069,2026-12-05,2026-12-05T21:00Z,2447,357,Nicholls,Texas A&M-CC,False,True,,2,pre,,,Thibodaux,LA
-401917560,2026-12-05,2026-12-05T21:00Z,2751,301,Wyoming,San Diego,False,False,,2,pre,,,Laramie,WY
-401917382,2026-12-05,2026-12-05T21:00Z,3084,16,Utah Valley,Sacramento St,False,True,,2,pre,,,Orem,UT
-401913421,2026-12-05,2026-12-05T21:00Z,2458,331,N Colorado,E Washington,False,True,,2,pre,,,Greeley,CO
-401911823,2026-12-05,2026-12-05T21:00Z,2382,2747,Mercer,Wofford,False,True,,2,pre,,,Macon,GA
-401911536,2026-12-05,2026-12-05T21:00Z,2638,155,UTEP,North Dakota,False,False,Cancun Challenge - Campus Game,2,pre,,,El Paso,TX
-401924914,2026-12-05,2026-12-05T21:30Z,21,2439,San Diego St,UNLV,False,False,,2,pre,,,San Diego,CA
-401923403,2026-12-05,2026-12-05T21:30Z,104,160,Boston U,New Hampshire,False,False,,2,pre,,,Boston,MA
-401920384,2026-12-05,2026-12-05T21:30Z,277,259,West Virginia,Virginia Tech,False,False,,2,pre,,,Morgantown,WV
+401909745,2026-12-05,2026-12-05T17:00Z,2599,12,St John's,Arizona,False,False,Hall of Fame Series - New York City,2,post,64.0,62.0,New York,NY
+401918951,2026-12-05,2026-12-05T17:00Z,130,97,Michigan,Louisville,True,False,,2,post,91.0,74.0,Detroit,MI
+401909754,2026-12-05,2026-12-05T17:00Z,239,235,Baylor,Memphis,False,False,,2,post,90.0,76.0,Waco,TX
+401909700,2026-12-05,2026-12-05T17:00Z,52,2168,Florida St,Dayton,False,False,,2,post,95.0,81.0,Tallahassee,FL
+401909538,2026-12-05,2026-12-05T17:00Z,227,2507,Rhode Island,Providence,False,False,,2,post,75.0,71.0,Kingston,RI
+401906809,2026-12-05,2026-12-05T17:00Z,201,9,Oklahoma,Arizona St,True,False,,2,post,54.0,59.0,Tulsa,OK
+401911265,2026-12-05,2026-12-05T17:30Z,179,2226,St Bonaventure,FAU,False,False,,2,post,77.0,72.0,Saint Bonaventure,NY
+401909497,2026-12-05,2026-12-05T18:00Z,156,158,Creighton,Nebraska,False,False,,2,post,73.0,78.0,Omaha,NE
+401923308,2026-12-05,2026-12-05T18:00Z,311,2619,Maine,Stony Brook,False,False,,2,post,50.0,65.0,Orono,ME
+401921805,2026-12-05,2026-12-05T18:00Z,96,2026,Kentucky,App State,False,False,,2,post,76.0,65.0,Lexington,KY
+401919852,2026-12-05,2026-12-05T18:00Z,284,107,Stonehill,Holy Cross,False,False,,2,post,70.0,68.0,South Easton,MA
+401919213,2026-12-05,2026-12-05T18:00Z,2523,2754,Robert Morris,Youngstown St,False,True,,2,post,59.0,69.0,Moon Township,PA
+401919210,2026-12-05,2026-12-05T18:00Z,2174,94,Detroit Mercy,N Kentucky,False,True,,2,post,63.0,69.0,Detroit,MI
+401911821,2026-12-05,2026-12-05T18:00Z,2678,2193,VMI,ETSU,False,True,,2,post,68.0,70.0,Lexington,VA
+401911820,2026-12-05,2026-12-05T18:00Z,2717,2643,W Carolina,The Citadel,False,True,,2,post,69.0,48.0,Cullowhee,NC
+401911397,2026-12-05,2026-12-05T18:00Z,2241,2511,Gardner-Webb,Queens,False,False,,2,post,75.0,86.0,Boiling Springs,NC
+401911041,2026-12-05,2026-12-05T18:00Z,2050,2199,Ball State,E Michigan,False,True,,2,post,87.0,83.0,Muncie,IN
+401926759,2026-12-05,2026-12-05T19:00Z,2329,2405,Lehigh,Monmouth,False,False,,2,post,74.0,71.0,Bethlehem,PA
+401921812,2026-12-05,2026-12-05T19:00Z,99,2275,LSU,Hofstra,False,False,,2,post,86.0,63.0,Baton Rouge,LA
+401929278,2026-12-05,2026-12-05T19:00Z,2182,2325,Drexel,La Salle,False,False,Big 5 Classic - Fifth Place Game,2,post,64.0,74.0,Philadelphia,PA
+401929041,2026-12-05,2026-12-05T19:00Z,2815,2437,Lindenwood,Omaha,False,False,,2,post,71.0,84.0,Saint Charles,MO
+401927370,2026-12-05,2026-12-05T19:00Z,339,98,Evansville,Western KY,False,False,,2,post,79.0,65.0,Evansville,IN
+401922286,2026-12-05,2026-12-05T19:00Z,2428,2908,NC Central,SC Upstate,False,False,,2,post,53.0,56.0,Durham,NC
+401921160,2026-12-05,2026-12-05T19:00Z,2379,2448,MD Eastern,NC A&T,False,False,,2,post,41.0,72.0,Princess Anne,MD
+401921109,2026-12-05,2026-12-05T19:00Z,91,2197,Bellarmine,E Illinois,False,False,,2,post,79.0,71.0,Louisville,KY
+401921089,2026-12-05,2026-12-05T19:00Z,2169,2378,Delaware St,UMBC,False,False,,2,post,60.0,64.0,Dover,DE
+401920967,2026-12-05,2026-12-05T19:00Z,2413,2506,Morehead St,Presbyterian,False,False,,2,post,69.0,60.0,Morehead,KY
+401920908,2026-12-05,2026-12-05T19:00Z,48,43,Delaware,Yale,False,False,,2,post,76.0,58.0,Newark,DE
+401920851,2026-12-05,2026-12-05T19:00Z,2083,2900,Bucknell,St Thomas,False,False,,2,post,79.0,69.0,Lewisburg,PA
+401920820,2026-12-05,2026-12-05T19:00Z,2545,2916,SE Louisiana,Incarnate Word,False,True,,2,post,68.0,63.0,Hammond,LA
+401920777,2026-12-05,2026-12-05T19:00Z,2142,172,Colgate,Cornell,False,False,,2,post,82.0,74.0,Hamilton,NY
+401920744,2026-12-05,2026-12-05T19:00Z,2097,2450,Campbell,Norfolk St,False,False,,2,post,84.0,72.0,Buies Creek,NC
+401919831,2026-12-05,2026-12-05T19:00Z,2415,2385,Morgan St,Mercyhurst,False,False,,2,post,69.0,71.0,Baltimore,MD
+401919811,2026-12-05,2026-12-05T19:00Z,45,112358,G Washington,Long Island,False,False,,2,post,88.0,57.0,Washington,DC
+401919739,2026-12-05,2026-12-05T19:00Z,2130,2287,Chicago St,Illinois St,False,False,,2,post,63.0,54.0,Chicago,IL
+401919212,2026-12-05,2026-12-05T19:00Z,2870,325,Purdue FW,Cleveland St,False,True,,2,post,67.0,68.0,Fort Wayne,IN
+401919211,2026-12-05,2026-12-05T19:00Z,85,2473,IU Indy,Oakland,False,True,,2,post,104.0,101.0,Indianapolis,IN
+401919209,2026-12-05,2026-12-05T19:00Z,2739,2750,Green Bay,Wright St,False,True,,2,post,83.0,75.0,Green Bay,WI
+401919051,2026-12-05,2026-12-05T19:00Z,87,2628,Notre Dame,TCU,False,False,,2,post,73.0,76.0,South Bend,IN
+401918981,2026-12-05,2026-12-05T19:00Z,151,2515,East Carolina,Radford,False,False,,2,post,85.0,79.0,Greenville,NC
+401911944,2026-12-05,2026-12-05T19:00Z,2433,2247,UL Monroe,Georgia St,False,True,,2,post,75.0,80.0,Monroe,LA
+401911822,2026-12-05,2026-12-05T19:00Z,2430,231,UNC Greensboro,Furman,False,True,,2,post,73.0,78.0,Greensboro,NC
+401911244,2026-12-05,2026-12-05T19:00Z,295,257,Old Dominion,Richmond,False,False,,2,post,66.0,59.0,Norfolk,VA
+401911040,2026-12-05,2026-12-05T19:00Z,189,2711,Bowling Green,W Michigan,False,True,,2,post,84.0,64.0,Bowling Green,OH
+401909529,2026-12-05,2026-12-05T19:00Z,269,275,Marquette,Wisconsin,False,False,,2,post,85.0,52.0,Milwaukee,WI
+401924899,2026-12-05,2026-12-05T19:15Z,167,166,New Mexico,New Mexico St,False,False,,2,post,72.0,64.0,Albuquerque,NM
+401925758,2026-12-05,2026-12-05T19:30Z,127,2181,Michigan St,Drake,False,False,,2,post,77.0,67.0,East Lansing,MI
+401928362,2026-12-05,2026-12-05T19:35Z,278,2582,Fresno St,Southern,False,False,,2,post,87.0,69.0,Fresno,CA
+401909711,2026-12-05,2026-12-05T20:00Z,221,2627,Pitt,Tarleton St,False,False,,2,in,,,Pittsburgh,PA
+401929621,2026-12-05,2026-12-05T20:00Z,6,2636,South Alabama,UTSA,False,False,,2,in,,,Mobile,AL
+401925712,2026-12-05,2026-12-05T20:00Z,324,2737,Coastal,Winthrop,False,False,,2,in,,,Conway,SC
+401921760,2026-12-05,2026-12-05T20:00Z,254,264,Utah,Washington,False,False,,2,in,,,Salt Lake City,UT
+401920881,2026-12-05,2026-12-05T20:00Z,294,2229,Jacksonville,FIU,False,False,,2,in,,,Jacksonville,FL
+401919208,2026-12-05,2026-12-05T20:00Z,2459,270,N Illinois,Milwaukee,False,True,,2,in,,,Dekalb,IL
+401911043,2026-12-05,2026-12-05T20:00Z,2117,195,C Michigan,Ohio,False,True,,2,in,,,Mount Pleasant,MI
+401917558,2026-12-05,2026-12-05T20:15Z,197,2608,Oklahoma St,Saint Mary's,False,False,,2,in,,,Stillwater,OK
+401920738,2026-12-05,2026-12-05T21:00Z,252,77,BYU,Northwestern,True,False,Bad Boy Mowers Series,2,in,,,Salt Lake City,UT
+401921880,2026-12-05,2026-12-05T21:00Z,2483,30,Oregon,USC,False,True,,2,in,,,Eugene,OR
+401929374,2026-12-05,2026-12-05T21:00Z,8,198,Arkansas,Oral Roberts,True,False,,2,in,,,North Little Rock,AR
+401926147,2026-12-05,2026-12-05T21:00Z,2565,2172,SIUE,Denver,False,False,,2,in,,,Edwardsville,IL
+401925069,2026-12-05,2026-12-05T21:00Z,2447,357,Nicholls,Texas A&M-CC,False,True,,2,in,,,Thibodaux,LA
+401917560,2026-12-05,2026-12-05T21:00Z,2751,301,Wyoming,San Diego,False,False,,2,in,,,Laramie,WY
+401917382,2026-12-05,2026-12-05T21:00Z,3084,16,Utah Valley,Sacramento St,False,True,,2,in,,,Orem,UT
+401913421,2026-12-05,2026-12-05T21:00Z,2458,331,N Colorado,E Washington,False,True,,2,in,,,Greeley,CO
+401911823,2026-12-05,2026-12-05T21:00Z,2382,2747,Mercer,Wofford,False,True,,2,in,,,Macon,GA
+401911536,2026-12-05,2026-12-05T21:00Z,2638,155,UTEP,North Dakota,False,False,Cancun Challenge - Campus Game,2,in,,,El Paso,TX
+401923403,2026-12-05,2026-12-05T21:30Z,104,160,Boston U,New Hampshire,False,False,,2,in,,,Boston,MA
+401920384,2026-12-05,2026-12-05T21:30Z,277,259,West Virginia,Virginia Tech,False,False,,2,in,,,Morgantown,WV
+401924914,2026-12-05,2026-12-05T21:30Z,21,2439,San Diego St,UNLV,False,False,,2,in,,,San Diego,CA
 401929279,2026-12-05,2026-12-05T21:45Z,219,218,Penn,Temple,True,False,Big 5 Classic - Third Place Game,2,pre,,,Philadelphia,PA
 401921724,2026-12-05,2026-12-05T22:00Z,2390,56,Miami,Stetson,False,False,,2,pre,,,Coral Gables,FL
 401924956,2026-12-05,2026-12-05T22:00Z,2377,2277,McNeese,Hou Christian,False,True,,2,pre,,,Lake Charles,LA
@@ -1557,7 +1557,7 @@ game_id,date,start,home_id,away_id,home_name,away_name,neutral,conf_game,notes,s
 401912234,2026-12-05,2026-12-06T00:00Z,399,349,UAlbany,Army,False,False,,2,pre,,,Albany,NY
 401911383,2026-12-05,2026-12-06T00:00Z,2569,2127,SC State,Charleston So,False,False,,2,pre,,,Orangeburg,SC
 401909557,2026-12-05,2026-12-06T00:00Z,103,2349,Boston College,UMass Lowell,False,False,,2,pre,,,Chestnut Hill,MA
-401929280,2026-12-05,2026-12-06T00:30Z,222,2603,Villanova,Saint Joseph's,False,False,Big 5 Classic - Championship,2,pre,,,Philadelphia,PA
+401929280,2026-12-05,2026-12-06T00:30Z,2603,222,Saint Joseph's,Villanova,True,False,Big 5 Classic - Championship,2,pre,,,Philadelphia,PA
 401920985,2026-12-05,2026-12-06T01:00Z,2617,2837,SF Austin,East Texas A&M,False,True,,2,pre,,,Nacogdoches,TX
 401920763,2026-12-05,2026-12-06T01:00Z,2057,2393,Belmont,MTSU,False,False,,2,pre,,,Nashville,TN
 401917559,2026-12-05,2026-12-06T01:00Z,2492,526,Pepperdine,FGCU,False,False,,2,pre,,,Malibu,CA
