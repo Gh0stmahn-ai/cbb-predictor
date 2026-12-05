@@ -393,3 +393,5 @@ game_id,season,date,home_id,away_id,home_name,away_name,home_pts,away_pts,neutra
 401926155,2027,2026-12-03,2546,405,SE Missouri,Mission,97.0,70.0,False,False,
 401920850,2027,2026-12-03,2900,121894,St Thomas,N Central (MN),106.0,44.0,False,False,
 401926079,2027,2026-12-04,2504,2299,Prairie View,Jarvis Chrstn,87.0,38.0,False,False,
+401927393,2027,2026-12-04,2350,2042,Loyola Chicago,Augustana (IL),86.0,46.0,False,False,
+401927390,2027,2026-12-04,2460,2685,Northern Iowa,Wartburg,82.0,62.0,False,False,
