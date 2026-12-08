@@ -1739,6 +1739,7 @@ game_id,date,start,home_id,away_id,home_name,away_name,neutral,conf_game,notes,s
 401909559,2026-12-12,2026-12-12T17:00Z,103,45,Boston College,G Washington,False,False,,2,pre,,,Chestnut Hill,MA
 401909520,2026-12-12,2026-12-12T17:00Z,46,153,Georgetown,North Carolina,False,False,,2,pre,,,Washington,DC
 401920080,2026-12-12,2026-12-12T17:30Z,2244,295,George Mason,Old Dominion,False,False,,2,pre,,,Fairfax,VA
+401928627,2026-12-12,2026-12-12T18:00Z,2627,2623,Tarleton St,Missouri St,False,False,,2,pre,,,Stephenville,TX
 401923309,2026-12-12,2026-12-12T18:00Z,311,104,Maine,Boston U,False,False,,2,pre,,,Orono,ME
 401921091,2026-12-12,2026-12-12T18:00Z,2681,2378,Wagner,UMBC,False,False,,2,pre,,,Staten Island,NY
 401920241,2026-12-12,2026-12-12T18:00Z,160,159,New Hampshire,Dartmouth,False,False,,2,pre,,,Durham,NH
@@ -1791,7 +1792,6 @@ game_id,date,start,home_id,away_id,home_name,away_name,neutral,conf_game,notes,s
 401921014,2026-12-12,2026-12-12T21:30Z,2546,140,SE Missouri,Kansas City,False,False,,2,pre,,,Cape Girardeau,MO
 401920891,2026-12-12,2026-12-12T21:30Z,164,2550,Rutgers,Seton Hall,False,False,Garden State Hardwood Classic,2,pre,,,Piscataway,NJ
 401918079,2026-12-12,2026-12-12T21:30Z,2628,228,TCU,Clemson,False,False,,2,pre,,,Fort Worth,TX
-401928627,2026-12-12,2026-12-12T22:00Z,2627,2623,Tarleton St,Missouri St,False,False,,2,pre,,,Stephenville,TX
 401926109,2026-12-12,2026-12-12T22:00Z,55,2193,Jax State,ETSU,False,False,,2,pre,,,Jacksonville,AL
 401921035,2026-12-12,2026-12-12T22:00Z,290,350,GA Southern,UNC Wilmington,False,False,,2,pre,,,Statesboro,GA
 401917569,2026-12-12,2026-12-12T22:00Z,279,3084,Pacific,Utah Valley,False,False,,2,pre,,,Stockton,CA
