@@ -1704,7 +1704,7 @@ game_id,date,start,home_id,away_id,home_name,away_name,neutral,conf_game,notes,s
 401921743,2026-12-09,2026-12-10T03:00Z,252,328,BYU,Utah State,False,False,,2,pre,,,Provo,UT
 401917564,2026-12-09,2026-12-10T03:00Z,2608,166,Saint Mary's,New Mexico St,False,False,,2,pre,,,Moraga,CA
 401911461,2026-12-09,2026-12-10T03:00Z,2440,2351,Nevada,LMU,False,False,,2,pre,,,Reno,NV
-401917565,2026-12-10,2026-12-10T19:00Z,2501,2320,Portland,Lamar,False,False,,2,pre,,,Portland,OR
+401917565,2026-12-10,2026-12-10T21:00Z,2501,2320,Portland,Lamar,False,False,,2,pre,,,Portland,OR
 401924269,2026-12-10,2026-12-11T00:00Z,2287,299,Illinois St,Long Beach St,False,False,,2,pre,,,Normal,IL
 401920926,2026-12-10,2026-12-11T00:00Z,2154,116,Coppin St,Mount St Marys,False,False,,2,pre,,,Baltimore,MD
 401920697,2026-12-10,2026-12-11T00:00Z,2771,261,Merrimack,Vermont,False,False,,2,pre,,,North Andover,MA
