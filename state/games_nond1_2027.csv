@@ -443,3 +443,5 @@ game_id,season,date,home_id,away_id,home_name,away_name,home_pts,away_pts,neutra
 401920767,2027,2026-12-09,2634,3083,Tennessee St,Oakwood,114.0,60.0,False,False,
 401917971,2027,2026-12-09,2000,2810,Abilene Chrstn,Hardin Simmons,85.0,61.0,False,False,
 401937682,2027,2026-12-09,2483,2848,Oregon,West Oregon,92.0,59.0,False,False,
+401920351,2027,2026-12-09,16,3246,Sacramento St,Bethesda,116.0,55.0,False,False,
+401929006,2027,2026-12-09,62,2267,Hawai'i,Hawaiʻi Hilo,92.0,70.0,False,False,
