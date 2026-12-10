@@ -1906,7 +1906,6 @@ game_id,date,start,home_id,away_id,home_name,away_name,neutral,conf_game,notes,s
 401911053,2026-12-16,2026-12-16T23:30Z,2084,2006,Buffalo,Akron,False,True,,2,pre,,,Buffalo,NY
 401909521,2026-12-16,2026-12-16T23:30Z,46,2529,Georgetown,Sacred Heart,False,False,,2,pre,,,Washington,DC
 401921725,2026-12-16,2026-12-17T00:00Z,2390,2016,Miami,Alcorn St,False,False,,2,pre,,,Coral Gables,FL
-401906766,2026-12-16,2026-12-17T00:00Z,58,333,South Florida,Alabama,False,False,,2,pre,,,Tampa,FL
 401928816,2026-12-16,2026-12-17T00:00Z,2649,2473,Toledo,Oakland,False,False,,2,pre,,,Toledo,OH
 401922256,2026-12-16,2026-12-17T00:00Z,2697,2011,West Florida,Alabama St,False,False,,2,pre,,,Pensacola,FL
 401922243,2026-12-16,2026-12-17T00:00Z,2750,56,Wright St,Stetson,False,False,,2,pre,,,Dayton,OH
@@ -1924,6 +1923,7 @@ game_id,date,start,home_id,away_id,home_name,away_name,neutral,conf_game,notes,s
 401911054,2026-12-16,2026-12-17T00:00Z,2050,195,Ball State,Ohio,False,True,,2,pre,,,Muncie,IN
 401909723,2026-12-16,2026-12-17T00:00Z,183,2099,Syracuse,Canisius,False,False,,2,pre,,,Syracuse,NY
 401909702,2026-12-16,2026-12-17T00:00Z,52,294,Florida St,Jacksonville,False,False,,2,pre,,,Tallahassee,FL
+401906766,2026-12-16,2026-12-17T00:00Z,58,333,South Florida,Alabama,False,False,,2,pre,,,Tampa,FL
 401902285,2026-12-16,2026-12-17T00:00Z,2086,2908,Butler,SC Upstate,False,False,,2,pre,,,Indianapolis,IN
 401920981,2026-12-16,2026-12-17T00:30Z,236,2569,Chattanooga,SC State,False,False,,2,pre,,,Chattanooga,TN
 401920713,2026-12-16,2026-12-17T00:30Z,98,288,Western KY,Lipscomb,False,False,,2,pre,,,Bowling Green,KY
@@ -1936,11 +1936,11 @@ game_id,date,start,home_id,away_id,home_name,away_name,neutral,conf_game,notes,s
 401911948,2026-12-16,2026-12-17T01:00Z,2032,6,Arkansas St,South Alabama,False,True,,2,pre,,,Jonesboro,AR
 401921069,2026-12-16,2026-12-17T01:30Z,326,2539,Texas St,San Francisco,False,False,,2,pre,,,San Marcos,TX
 401916310,2026-12-16,2026-12-17T01:30Z,135,2640,Minnesota,Texas Southern,False,False,,2,pre,,,Minneapolis,MN
+401911950,2026-12-16,2026-12-17T01:30Z,2653,2348,Troy,Louisiana Tech,False,True,,2,pre,,,Troy,AL
 401906873,2026-12-16,2026-12-17T02:00Z,251,235,Texas,Memphis,False,False,,2,pre,,,Austin,TX
 401918953,2026-12-16,2026-12-17T02:00Z,97,112358,Louisville,Long Island,False,False,,2,pre,,,Louisville,KY
 401920437,2026-12-16,2026-12-17T02:00Z,68,3084,Boise St,Utah Valley,False,False,,2,pre,,,Boise,ID
 401917576,2026-12-16,2026-12-17T02:00Z,254,2501,Utah,Portland,False,False,,2,pre,,,Salt Lake City,UT
-401911950,2026-12-16,2026-12-17T02:15Z,2653,2348,Troy,Louisiana Tech,False,True,,2,pre,,,Troy,AL
 401926075,2026-12-16,2026-12-17T03:30Z,2483,2582,Oregon,Southern,False,False,,2,pre,,,Eugene,OR
 401922513,2026-12-17,2026-12-17T23:00Z,93,2287,Murray St,Illinois St,False,True,,2,pre,,,Murray,KY
 401920927,2026-12-17,2026-12-18T00:00Z,158,116,Nebraska,Mount St Marys,False,False,,2,pre,,,Lincoln,NE
