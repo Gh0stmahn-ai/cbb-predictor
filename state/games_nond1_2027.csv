@@ -445,3 +445,7 @@ game_id,season,date,home_id,away_id,home_name,away_name,home_pts,away_pts,neutra
 401937682,2027,2026-12-09,2483,2848,Oregon,West Oregon,92.0,59.0,False,False,
 401920351,2027,2026-12-09,16,3246,Sacramento St,Bethesda,116.0,55.0,False,False,
 401929006,2027,2026-12-09,62,2267,Hawai'i,Hawaiʻi Hilo,92.0,70.0,False,False,
+401926205,2027,2026-12-10,2678,495,VMI,Bluefield,89.0,46.0,False,False,
+401921110,2027,2026-12-10,91,2589,Bellarmine,Spalding,80.0,44.0,False,False,
+401927868,2027,2026-12-10,2464,131646,N Arizona,Nelson AIC,82.0,68.0,False,False,
+401925944,2027,2026-12-10,3101,130183,Utah Tech,Justice,110.0,79.0,False,False,
