@@ -1804,12 +1804,11 @@ game_id,date,start,home_id,away_id,home_name,away_name,neutral,conf_game,notes,s
 401917568,2026-12-12,2026-12-12T23:30Z,167,2608,New Mexico,Saint Mary's,False,False,,2,pre,,,Albuquerque,NM
 401909510,2026-12-12,2026-12-12T23:30Z,139,305,Saint Louis,DePaul,False,False,,2,pre,,,St. Louis,MO
 401906797,2026-12-12,2026-12-12T23:30Z,269,344,Marquette,Mississippi St,False,False,,2,pre,,,Milwaukee,WI
-401921690,2026-12-12,2026-12-13T00:00Z,142,158,Missouri,Nebraska,True,False,Bad Boy Mowers Series,2,pre,,,Kansas City,MO
+401921690,2026-12-12,2026-12-13T00:00Z,158,142,Nebraska,Missouri,True,False,Bad Boy Mowers Series,2,pre,,,Kansas City,MO
 401926118,2026-12-12,2026-12-13T00:00Z,2506,2535,Presbyterian,Samford,False,False,,2,pre,,,Clinton,SC
 401923319,2026-12-12,2026-12-13T00:00Z,399,2561,UAlbany,Siena,False,False,,2,pre,,,Albany,NY
 401920778,2026-12-12,2026-12-13T00:00Z,314,2142,Iona,Colgate,False,False,,2,pre,,,New Rochelle,NY
 401919025,2026-12-12,2026-12-13T00:00Z,98,5,Western KY,UAB,False,False,,2,pre,,,Bowling Green,KY
-401917570,2026-12-12,2026-12-13T00:00Z,93,2541,Murray St,Santa Clara,True,False,Jack Jones Classic,2,pre,,,Henderson,NV
 401911191,2026-12-12,2026-12-13T00:00Z,2168,58,Dayton,South Florida,False,False,,2,pre,,,Dayton,OH
 401911051,2026-12-12,2026-12-13T00:00Z,2309,113,Kent State,UMass,False,True,,2,pre,,,Kent,OH
 401920283,2026-12-12,2026-12-13T00:30Z,2184,2099,Duquesne,Canisius,False,False,,2,pre,,,Pittsburgh,PA
@@ -1824,6 +1823,7 @@ game_id,date,start,home_id,away_id,home_name,away_name,neutral,conf_game,notes,s
 401911462,2026-12-12,2026-12-13T03:00Z,2440,2534,Nevada,Sam Houston,False,False,,2,pre,,,Reno,NV
 401909498,2026-12-12,2026-12-13T03:00Z,156,2250,Creighton,Gonzaga,False,False,,2,pre,,,Omaha,NE
 401929007,2026-12-12,2026-12-13T04:59Z,62,2545,Hawai'i,SE Louisiana,False,False,,2,pre,,,Honolulu,HI
+401917570,2026-12-12,2026-12-13T04:59Z,93,2541,Murray St,Santa Clara,True,False,Jack Jones Classic,2,pre,,,Henderson,NV
 401920432,2026-12-13,2026-12-13T17:00Z,258,2717,Virginia,W Carolina,False,False,,2,pre,,,Charlottesville,VA
 401922214,2026-12-13,2026-12-13T17:00Z,526,2016,FGCU,Alcorn St,False,False,,2,pre,,,Fort Myers,FL
 401921246,2026-12-13,2026-12-13T18:00Z,2697,2426,West Florida,Navy,False,False,,2,pre,,,Pensacola,FL

@@ -449,3 +449,6 @@ game_id,season,date,home_id,away_id,home_name,away_name,home_pts,away_pts,neutra
 401921110,2027,2026-12-10,91,2589,Bellarmine,Spalding,80.0,44.0,False,False,
 401927868,2027,2026-12-10,2464,131646,N Arizona,Nelson AIC,82.0,68.0,False,False,
 401925944,2027,2026-12-10,3101,130183,Utah Tech,Justice,110.0,79.0,False,False,
+401927372,2027,2026-12-11,339,2855,Evansville,Brescia,105.0,62.0,False,False,
+401929375,2027,2026-12-11,2453,2161,North Alabama,Cumberland,118.0,71.0,False,False,
+401926798,2027,2026-12-11,2335,3077,Liberty,KCU,118.0,47.0,False,False,
