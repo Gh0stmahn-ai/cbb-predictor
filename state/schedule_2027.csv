@@ -2087,7 +2087,7 @@ game_id,date,start,home_id,away_id,home_name,away_name,neutral,conf_game,notes,s
 401916311,2026-12-20,2026-12-20T19:00Z,135,2016,Minnesota,Alcorn St,False,False,,2,pre,,,Minneapolis,MN
 401911207,2026-12-20,2026-12-20T19:00Z,2230,2115,Fordham,C Connecticut,False,False,,2,pre,,,Bronx,NY
 401906789,2026-12-20,2026-12-20T19:00Z,61,2241,Georgia,Gardner-Webb,False,False,,2,pre,,,Athens,GA
-401920433,2026-12-20,2026-12-20T20:00Z,41,258,UConn,Virginia,True,False,,2,pre,,,New York,NY
+401920433,2026-12-20,2026-12-20T20:00Z,258,41,Virginia,UConn,True,False,,2,pre,,,New York,NY
 401918062,2026-12-20,2026-12-20T20:00Z,25,2582,California,Southern,False,False,,2,pre,,,Berkeley,CA
 401911259,2026-12-20,2026-12-20T20:00Z,139,2296,Saint Louis,Jackson St,False,False,,2,pre,,,St. Louis,MO
 401919766,2026-12-20,2026-12-20T21:00Z,158,161,Nebraska,FDU,False,False,,2,pre,,,Lincoln,NE
