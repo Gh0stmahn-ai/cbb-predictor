@@ -1899,7 +1899,6 @@ game_id,date,start,home_id,away_id,home_name,away_name,neutral,conf_game,notes,s
 401909734,2026-12-15,2026-12-16T02:00Z,154,2241,Wake Forest,Gardner-Webb,False,False,,2,pre,,,Winston-Salem,NC
 401917574,2026-12-15,2026-12-16T03:00Z,2547,2046,Seattle U,Austin Peay,False,False,,2,pre,,,Seattle,WA
 401924708,2026-12-16,2026-12-16T23:00Z,171,2450,Columbia,Norfolk St,False,False,,2,pre,,,New York,NY
-401922256,2026-12-16,2026-12-16T23:00Z,2697,2011,West Florida,Alabama St,False,False,,2,pre,,,Pensacola,FL
 401906788,2026-12-16,2026-12-16T23:00Z,61,2698,Georgia,West Georgia,False,False,,2,pre,,,Athens,GA
 401926136,2026-12-16,2026-12-16T23:30Z,164,2612,Rutgers,Saint Peter's,False,False,,2,pre,,,Piscataway,NJ
 401920242,2026-12-16,2026-12-16T23:30Z,218,159,Temple,Dartmouth,False,False,,2,pre,,,Philadelphia,PA
@@ -1909,6 +1908,7 @@ game_id,date,start,home_id,away_id,home_name,away_name,neutral,conf_game,notes,s
 401921725,2026-12-16,2026-12-17T00:00Z,2390,2016,Miami,Alcorn St,False,False,,2,pre,,,Coral Gables,FL
 401921770,2026-12-16,2026-12-17T00:00Z,277,2464,West Virginia,N Arizona,False,False,,2,pre,,,Morgantown,WV
 401928816,2026-12-16,2026-12-17T00:00Z,2649,2473,Toledo,Oakland,False,False,,2,pre,,,Toledo,OH
+401922256,2026-12-16,2026-12-17T00:00Z,2697,2011,West Florida,Alabama St,False,False,,2,pre,,,Pensacola,FL
 401922243,2026-12-16,2026-12-17T00:00Z,2750,56,Wright St,Stetson,False,False,,2,pre,,,Dayton,OH
 401922236,2026-12-16,2026-12-17T00:00Z,2511,2427,Queens,UNC Asheville,False,False,,2,pre,,,Charlotte,NC
 401921758,2026-12-16,2026-12-17T00:00Z,2116,2229,UCF,FIU,False,False,,2,pre,,,Orlando,FL
