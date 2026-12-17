@@ -486,3 +486,8 @@ game_id,season,date,home_id,away_id,home_name,away_name,home_pts,away_pts,neutra
 401921290,2027,2026-12-15,107,477,Holy Cross,Lesley,90.0,42.0,False,False,
 401929622,2027,2026-12-15,2636,3158,UTSA,Lady of Lake,85.0,55.0,False,False,
 401925643,2027,2026-12-15,2010,2917,Alabama A&M,LeMoyne-Owen,82.0,34.0,False,False,
+401928400,2027,2026-12-16,2029,3120,AR-Pine Bluff,Ecclesia,128.0,70.0,False,False,
+401926786,2027,2026-12-16,55,2890,Jax State,Reinhardt,93.0,50.0,False,False,
+401921101,2027,2026-12-16,242,128256,Rice,Biblical Stud,74.0,64.0,False,False,
+401923450,2027,2026-12-16,2349,524,UMass Lowell,Fisher,133.0,56.0,False,False,
+401926115,2027,2026-12-16,231,2632,Furman,TN Wesleyan,106.0,67.0,False,False,
