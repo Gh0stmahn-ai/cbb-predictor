@@ -493,3 +493,5 @@ game_id,season,date,home_id,away_id,home_name,away_name,home_pts,away_pts,neutra
 401926115,2027,2026-12-16,231,2632,Furman,TN Wesleyan,106.0,67.0,False,False,
 401926828,2027,2026-12-16,2261,108806,Hampton,Mid Atl Chrstn,122.0,59.0,False,False,
 401926163,2027,2026-12-16,2643,2648,The Citadel,Toccoa Falls,96.0,57.0,False,False,
+401930159,2027,2026-12-16,2638,3081,UTEP,UT Prmian Basn,87.0,63.0,False,False,
+401926232,2027,2026-12-16,2172,2862,Denver,CO Christian,71.0,40.0,False,False,
