@@ -1956,7 +1956,7 @@ game_id,date,start,home_id,away_id,home_name,away_name,neutral,conf_game,notes,s
 401911528,2026-12-17,2026-12-18T02:00Z,302,304,UC Davis,Idaho St,False,False,,2,pre,,,Davis,CA
 401906812,2026-12-17,2026-12-18T02:00Z,201,2296,Oklahoma,Jackson St,False,False,,2,pre,,,Norman,OK
 401921172,2026-12-17,2026-12-18T02:30Z,204,325,Oregon St,Cleveland St,False,False,,2,pre,,,Corvallis,OR
-401925825,2026-12-18,2026-12-18T17:00Z,82,2429,UIC,Charlotte,False,False,,2,pre,,,Chicago,IL
+401925825,2026-12-18,2026-12-18T17:00Z,82,2429,UIC,Charlotte,False,False,,2,in,,,Chicago,IL
 401911235,2026-12-18,2026-12-18T19:00Z,2350,2226,Loyola Chicago,FAU,True,False,Texas Legends Classic,2,pre,,,Frisco,TX
 401911463,2026-12-18,2026-12-18T21:30Z,2440,36,Nevada,Colorado St,True,False,Texas Legends Classic,2,pre,,,Frisco,TX
 401921828,2026-12-18,2026-12-18T22:00Z,238,88,Vanderbilt,S Indiana,False,False,,2,pre,,,Nashville,TN
@@ -1990,8 +1990,9 @@ game_id,date,start,home_id,away_id,home_name,away_name,neutral,conf_game,notes,s
 401917578,2026-12-18,2026-12-19T04:00Z,279,2582,Pacific,Southern,False,False,,2,pre,,,Stockton,CA
 401909793,2026-12-19,2026-12-19T17:00Z,194,2305,Ohio State,Kansas,True,False,CBS Sports Classic,2,pre,,,New York,NY
 401920571,2026-12-19,2026-12-19T17:00Z,46,2550,Georgetown,Seton Hall,False,True,,2,pre,,,Washington,DC
+401919741,2026-12-19,2026-12-19T17:00Z,233,2130,South Dakota,Chicago St,False,False,,2,pre,,,Vermillion,SD
 401911268,2026-12-19,2026-12-19T17:00Z,179,2385,St Bonaventure,Mercyhurst,False,False,,2,pre,,,Saint Bonaventure,NY
-401909540,2026-12-19,2026-12-19T17:00Z,2507,183,Providence,Syracuse,True,False,Hall of Fame Series - Orlando,2,pre,,,Boston,MA
+401909540,2026-12-19,2026-12-19T17:00Z,2507,183,Providence,Syracuse,True,False,Hall of Fame Series - Boston,2,pre,,,Boston,MA
 401922516,2026-12-19,2026-12-19T18:00Z,282,93,Indiana St,Murray St,False,True,,2,pre,,,Terre Haute,IN
 401921189,2026-12-19,2026-12-19T18:00Z,219,2405,Penn,Monmouth,False,False,,2,pre,,,Philadelphia,PA
 401920068,2026-12-19,2026-12-19T18:00Z,111,227,Northeastern,Rhode Island,False,False,,2,pre,,,Boston,MA
@@ -2006,7 +2007,6 @@ game_id,date,start,home_id,away_id,home_name,away_name,neutral,conf_game,notes,s
 401922058,2026-12-19,2026-12-19T19:00Z,350,2515,UNC Wilmington,Radford,False,False,,2,pre,,,Wilmington,NC
 401921247,2026-12-19,2026-12-19T19:00Z,2426,2506,Navy,Presbyterian,False,False,,2,pre,,,Annapolis,MD
 401920200,2026-12-19,2026-12-19T19:00Z,2603,2154,Saint Joseph's,Coppin St,False,False,,2,pre,,,Philadelphia,PA
-401919741,2026-12-19,2026-12-19T19:00Z,233,2130,South Dakota,Chicago St,False,False,,2,pre,,,Vermillion,SD
 401918999,2026-12-19,2026-12-19T19:00Z,58,338,South Florida,Kennesaw St,False,False,,2,pre,,,Tampa,FL
 401917973,2026-12-19,2026-12-19T19:00Z,56,2000,Stetson,Abilene Chrstn,False,False,,2,pre,,,DeLand,FL
 401917909,2026-12-19,2026-12-19T19:00Z,2698,2697,West Georgia,West Florida,False,False,,2,pre,,,Carrollton,GA

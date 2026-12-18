@@ -496,3 +496,6 @@ game_id,season,date,home_id,away_id,home_name,away_name,home_pts,away_pts,neutra
 401930159,2027,2026-12-16,2638,3081,UTEP,UT Prmian Basn,87.0,63.0,False,False,
 401926232,2027,2026-12-16,2172,2862,Denver,CO Christian,71.0,40.0,False,False,
 401921179,2027,2026-12-17,85,546,IU Indy,Judson,122.0,61.0,False,False,
+401928792,2027,2026-12-17,166,3154,New Mexico St,Southwest,115.0,55.0,False,False,
+401917944,2027,2026-12-17,2110,3134,C Arkansas,Champ Chrstn,123.0,54.0,False,False,
+401920724,2027,2026-12-17,331,2548,E Washington,Seattle Pac,91.0,68.0,False,False,
