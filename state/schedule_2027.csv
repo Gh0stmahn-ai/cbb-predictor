@@ -1988,18 +1988,18 @@ game_id,date,start,home_id,away_id,home_name,away_name,neutral,conf_game,notes,s
 401917577,2026-12-18,2026-12-19T03:00Z,2608,314,Saint Mary's,Iona,False,False,,2,pre,,,Moraga,CA
 401911477,2026-12-18,2026-12-19T03:00Z,24,23,Stanford,San José St,False,False,,2,pre,,,Stanford,CA
 401917578,2026-12-18,2026-12-19T04:00Z,279,2582,Pacific,Southern,False,False,,2,pre,,,Stockton,CA
-401909793,2026-12-19,2026-12-19T17:00Z,194,2305,Ohio State,Kansas,True,False,CBS Sports Classic,2,pre,,,New York,NY
-401920571,2026-12-19,2026-12-19T17:00Z,46,2550,Georgetown,Seton Hall,False,True,,2,pre,,,Washington,DC
-401919741,2026-12-19,2026-12-19T17:00Z,233,2130,South Dakota,Chicago St,False,False,,2,pre,,,Vermillion,SD
-401911268,2026-12-19,2026-12-19T17:00Z,179,2385,St Bonaventure,Mercyhurst,False,False,,2,pre,,,Saint Bonaventure,NY
-401909540,2026-12-19,2026-12-19T17:00Z,2507,183,Providence,Syracuse,True,False,Hall of Fame Series - Boston,2,pre,,,Boston,MA
-401922516,2026-12-19,2026-12-19T18:00Z,282,93,Indiana St,Murray St,False,True,,2,pre,,,Terre Haute,IN
-401921189,2026-12-19,2026-12-19T18:00Z,219,2405,Penn,Monmouth,False,False,,2,pre,,,Philadelphia,PA
-401920068,2026-12-19,2026-12-19T18:00Z,111,227,Northeastern,Rhode Island,False,False,,2,pre,,,Boston,MA
-401916301,2026-12-19,2026-12-19T18:00Z,120,2579,Maryland,South Carolina,True,False,,2,pre,,,Baltimore,MD
-401911825,2026-12-19,2026-12-19T18:00Z,2643,2635,The Citadel,Tennessee Tech,False,True,,2,pre,,,Charleston,SC
-401911059,2026-12-19,2026-12-19T18:00Z,113,284,UMass,Stonehill,False,False,,2,pre,,,Amherst,MA
-401911058,2026-12-19,2026-12-19T18:00Z,193,2050,Miami OH,Ball State,False,True,,2,pre,,,Oxford,OH
+401909793,2026-12-19,2026-12-19T17:00Z,194,2305,Ohio State,Kansas,True,False,CBS Sports Classic,2,in,,,New York,NY
+401920571,2026-12-19,2026-12-19T17:00Z,46,2550,Georgetown,Seton Hall,False,True,,2,in,,,Washington,DC
+401919741,2026-12-19,2026-12-19T17:00Z,233,2130,South Dakota,Chicago St,False,False,,2,in,,,Vermillion,SD
+401911268,2026-12-19,2026-12-19T17:00Z,179,2385,St Bonaventure,Mercyhurst,False,False,,2,in,,,Saint Bonaventure,NY
+401909540,2026-12-19,2026-12-19T17:00Z,183,2507,Syracuse,Providence,True,False,Hall of Fame Series - Boston,2,in,,,Boston,MA
+401922516,2026-12-19,2026-12-19T18:00Z,282,93,Indiana St,Murray St,False,True,,2,in,,,Terre Haute,IN
+401921189,2026-12-19,2026-12-19T18:00Z,219,2405,Penn,Monmouth,False,False,,2,in,,,Philadelphia,PA
+401920068,2026-12-19,2026-12-19T18:00Z,111,227,Northeastern,Rhode Island,False,False,,2,in,,,Boston,MA
+401916301,2026-12-19,2026-12-19T18:00Z,120,2579,Maryland,South Carolina,True,False,,2,in,,,Baltimore,MD
+401911825,2026-12-19,2026-12-19T18:00Z,2643,2635,The Citadel,Tennessee Tech,False,True,,2,in,,,Charleston,SC
+401911059,2026-12-19,2026-12-19T18:00Z,113,284,UMass,Stonehill,False,False,,2,in,,,Amherst,MA
+401911058,2026-12-19,2026-12-19T18:00Z,193,2050,Miami OH,Ball State,False,True,,2,in,,,Oxford,OH
 401918954,2026-12-19,2026-12-19T18:30Z,97,2199,Louisville,E Michigan,False,False,,2,pre,,,Louisville,KY
 401925861,2026-12-19,2026-12-19T19:00Z,218,2750,Temple,Wright St,False,False,,2,pre,,,Philadelphia,PA
 401925843,2026-12-19,2026-12-19T19:00Z,2261,2379,Hampton,MD Eastern,False,False,,2,pre,,,Hampton,VA
@@ -2025,10 +2025,10 @@ game_id,date,start,home_id,away_id,home_name,away_name,neutral,conf_game,notes,s
 401911954,2026-12-19,2026-12-19T20:00Z,2572,256,Southern Miss,James Madison,False,True,,2,pre,,,Hattiesburg,MS
 401911953,2026-12-19,2026-12-19T20:00Z,2032,290,Arkansas St,GA Southern,False,True,,2,pre,,,Jonesboro,AR
 401902286,2026-12-19,2026-12-19T20:00Z,59,2086,Georgia Tech,Butler,True,False,Indy Classic,2,pre,,,Indianapolis,IN
-401909735,2026-12-19,2026-12-19T20:30Z,154,277,Wake Forest,West Virginia,True,False,Rocket Money Holiday Hoopfest,2,pre,,,Greensboro,NC
 401920768,2026-12-19,2026-12-19T20:30Z,2634,2010,Tennessee St,Alabama A&M,False,False,,2,pre,,,Nashville,TN
 401920081,2026-12-19,2026-12-19T20:30Z,2244,119,George Mason,Towson,True,False,,2,pre,,,Baltimore,MD
 401918975,2026-12-19,2026-12-19T20:30Z,2439,2567,UNLV,SMU,True,False,Hall of Fame Series - Phoenix,2,pre,,,Phoenix,AZ
+401909735,2026-12-19,2026-12-19T20:45Z,154,277,Wake Forest,West Virginia,True,False,Rocket Money Holiday Hoopfest,2,pre,,,Greensboro,NC
 401923320,2026-12-19,2026-12-19T21:00Z,2182,399,Drexel,UAlbany,False,False,,2,pre,,,Philadelphia,PA
 401922237,2026-12-19,2026-12-19T21:00Z,2453,2511,North Alabama,Queens,False,False,,2,pre,,,Florence,AL
 401920803,2026-12-19,2026-12-19T21:00Z,2,275,Auburn,Wisconsin,True,False,Bad Boy Mowers Series,2,pre,,,Nashville,TN
@@ -2051,10 +2051,10 @@ game_id,date,start,home_id,away_id,home_name,away_name,neutral,conf_game,notes,s
 401919053,2026-12-19,2026-12-19T22:00Z,2628,107,TCU,Holy Cross,False,False,,2,pre,,,Fort Worth,TX
 401911829,2026-12-19,2026-12-19T22:00Z,2535,2747,Samford,Wofford,False,True,,2,pre,,,Homewood,AL
 401925092,2026-12-19,2026-12-19T22:30Z,292,2617,UT Rio Grande,SF Austin,False,True,,2,pre,,,Edinburg,TX
+401911956,2026-12-19,2026-12-19T22:30Z,6,295,South Alabama,Old Dominion,False,True,,2,pre,,,Mobile,AL
 401909768,2026-12-19,2026-12-19T22:30Z,2509,38,Purdue,Colorado,True,False,Indy Classic,2,pre,,,Indianapolis,IN
 401922228,2026-12-19,2026-12-19T23:00Z,250,2454,UT Arlington,North Florida,False,False,,2,pre,,,Arlington,TX
 401920822,2026-12-19,2026-12-19T23:00Z,2837,2545,East Texas A&M,SE Louisiana,False,True,,2,pre,,,Commerce,TX
-401911956,2026-12-19,2026-12-19T23:00Z,6,295,South Alabama,Old Dominion,False,True,,2,pre,,,Mobile,AL
 401911215,2026-12-19,2026-12-19T23:00Z,45,2539,G Washington,San Francisco,True,False,Texas Legends Classic,2,pre,,,Frisco,TX
 401911193,2026-12-19,2026-12-19T23:00Z,2335,2168,Liberty,Dayton,False,False,,2,pre,,,Lynchburg,VA
 401909747,2026-12-19,2026-12-19T23:30Z,12,8,Arizona,Arkansas,True,False,Desert Diamond Hall of Fame Series - Phoenix,2,pre,,,Phoenix,AZ
