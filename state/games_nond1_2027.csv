@@ -499,3 +499,6 @@ game_id,season,date,home_id,away_id,home_name,away_name,home_pts,away_pts,neutra
 401928792,2027,2026-12-17,166,3154,New Mexico St,Southwest,115.0,55.0,False,False,
 401917944,2027,2026-12-17,2110,3134,C Arkansas,Champ Chrstn,123.0,54.0,False,False,
 401920724,2027,2026-12-17,331,2548,E Washington,Seattle Pac,91.0,68.0,False,False,
+401920755,2027,2026-12-18,2754,130195,Youngstown St,PSU Shenango,127.0,56.0,False,False,
+401928401,2027,2026-12-18,2029,3134,AR-Pine Bluff,Champ Chrstn,109.0,56.0,False,False,
+401911386,2027,2026-12-18,2127,2496,Charleston So,Piedmont,102.0,65.0,False,False,
