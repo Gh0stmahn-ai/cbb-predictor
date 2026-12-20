@@ -2071,14 +2071,14 @@ game_id,date,start,home_id,away_id,home_name,away_name,neutral,conf_game,notes,s
 401917581,2026-12-19,2026-12-20T02:00Z,2351,2934,LMU,Bakersfield,False,False,,2,pre,,,Los Angeles,CA
 401921677,2026-12-19,2026-12-20T03:00Z,21,252,San Diego St,BYU,True,False,Acrisure Series,2,pre,,,Palm Springs,CA
 401909756,2026-12-19,2026-12-20T03:00Z,264,239,Washington,Baylor,False,False,,2,pre,,,Seattle,WA
-401920779,2026-12-20,2026-12-20T17:00Z,2142,2561,Colgate,Siena,False,False,,2,pre,,,Hamilton,NY
-401912237,2026-12-20,2026-12-20T17:00Z,164,349,Rutgers,Army,False,False,,2,pre,,,Piscataway,NJ
-401909560,2026-12-20,2026-12-20T17:00Z,103,2441,Boston College,New Haven,False,False,,2,pre,,,Chestnut Hill,MA
-401909703,2026-12-20,2026-12-20T18:00Z,52,248,Florida St,Houston,True,False,Jacksonville Hoops Showdown,2,pre,,,Jacksonville,FL
-401923404,2026-12-20,2026-12-20T18:00Z,2349,104,UMass Lowell,Boston U,False,False,,2,pre,,,Lowell,MA
-401923313,2026-12-20,2026-12-20T18:00Z,160,2363,New Hampshire,Manhattan,False,False,,2,pre,,,Durham,NH
-401920910,2026-12-20,2026-12-20T18:00Z,2803,48,Bryant,Delaware,False,False,,2,pre,,,Smithfield,RI
-401919045,2026-12-20,2026-12-20T18:00Z,197,77,Oklahoma St,Northwestern,True,False,Tulsa Hoops Showdown,2,pre,,,Tulsa,OK
+401920779,2026-12-20,2026-12-20T17:00Z,2142,2561,Colgate,Siena,False,False,,2,in,,,Hamilton,NY
+401912237,2026-12-20,2026-12-20T17:00Z,164,349,Rutgers,Army,False,False,,2,in,,,Piscataway,NJ
+401909560,2026-12-20,2026-12-20T17:00Z,103,2441,Boston College,New Haven,False,False,,2,in,,,Chestnut Hill,MA
+401909703,2026-12-20,2026-12-20T18:00Z,52,248,Florida St,Houston,True,False,Jacksonville Hoops Showdown,2,in,,,Jacksonville,FL
+401923404,2026-12-20,2026-12-20T18:00Z,2349,104,UMass Lowell,Boston U,False,False,,2,in,,,Lowell,MA
+401923313,2026-12-20,2026-12-20T18:00Z,160,2363,New Hampshire,Manhattan,False,False,,2,in,,,Durham,NH
+401920910,2026-12-20,2026-12-20T18:00Z,2803,48,Bryant,Delaware,False,False,,2,in,,,Smithfield,RI
+401919045,2026-12-20,2026-12-20T18:00Z,197,77,Oklahoma St,Northwestern,True,False,Tulsa Hoops Showdown,2,in,,,Tulsa,OK
 401926760,2026-12-20,2026-12-20T19:00Z,2229,2329,FIU,Lehigh,False,False,,2,pre,,,Miami,FL
 401924848,2026-12-20,2026-12-20T19:00Z,2184,315,Duquesne,Niagara,False,False,,2,pre,,,Pittsburgh,PA
 401922026,2026-12-20,2026-12-20T19:00Z,2449,304,N Dakota St,Idaho St,False,False,,2,pre,,,Fargo,ND
