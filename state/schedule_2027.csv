@@ -2104,20 +2104,20 @@ game_id,date,start,home_id,away_id,home_name,away_name,neutral,conf_game,notes,s
 401911236,2026-12-20,2026-12-21T01:30Z,2350,2440,Loyola Chicago,Nevada,True,False,Texas Legends Classic,2,pre,,,Frisco,TX
 401930158,2026-12-20,2026-12-21T02:00Z,2638,47,UTEP,Howard,False,False,Sun Bowl Invitational,2,pre,,,El Paso,TX
 401929008,2026-12-20,2026-12-21T03:00Z,62,300,Hawai'i,UC Irvine,False,False,,2,pre,,,Honolulu,HI
-401924996,2026-12-21,2026-12-21T17:00Z,2916,2443,Incarnate Word,LSU N Orleans,False,True,,2,pre,,,San Antonio,TX
-401921726,2026-12-21,2026-12-21T18:00Z,2390,2908,Miami,SC Upstate,False,False,,2,pre,,,Coral Gables,FL
-401920814,2026-12-21,2026-12-21T19:00Z,245,2454,Texas A&M,North Florida,False,False,,2,pre,,,College Station,TX
-401928392,2026-12-21,2026-12-21T19:00Z,2755,2026,Grambling,App State,False,False,,2,pre,,,Grambling,LA
-401923310,2026-12-21,2026-12-21T19:00Z,311,2771,Maine,Merrimack,False,False,,2,pre,,,Orono,ME
-401919791,2026-12-21,2026-12-21T19:00Z,87,2330,Notre Dame,Le Moyne,False,False,,2,pre,,,South Bend,IN
-401928628,2026-12-21,2026-12-21T20:00Z,2623,82,Missouri St,UIC,False,False,,2,pre,,,Springfield,MO
-401921016,2026-12-21,2026-12-21T20:00Z,140,2565,Kansas City,SIUE,False,False,,2,pre,,,Kansas City,MO
-401919027,2026-12-21,2026-12-21T20:00Z,5,2427,UAB,UNC Asheville,False,False,,2,pre,,,Birmingham,AL
-401911343,2026-12-21,2026-12-21T20:00Z,2005,2198,Air Force,E Kentucky,False,False,,2,pre,,,Colorado Springs,CO
-401925735,2026-12-21,2026-12-21T21:00Z,130,2174,Michigan,Detroit Mercy,False,False,,2,pre,,,Ann Arbor,MI
-401917677,2026-12-21,2026-12-21T21:00Z,2539,202,San Francisco,Tulsa,True,False,Texas Legends Classic,2,pre,,,Frisco,TX
+401924996,2026-12-21,2026-12-21T17:00Z,2916,2443,Incarnate Word,LSU N Orleans,False,True,,2,post,68.0,62.0,San Antonio,TX
+401921726,2026-12-21,2026-12-21T18:00Z,2390,2908,Miami,SC Upstate,False,False,,2,post,97.0,69.0,Coral Gables,FL
+401920814,2026-12-21,2026-12-21T19:00Z,245,2454,Texas A&M,North Florida,False,False,,2,post,95.0,73.0,College Station,TX
+401928392,2026-12-21,2026-12-21T19:00Z,2755,2026,Grambling,App State,False,False,,2,post,68.0,62.0,Grambling,LA
+401923310,2026-12-21,2026-12-21T19:00Z,311,2771,Maine,Merrimack,False,False,,2,post,56.0,72.0,Orono,ME
+401919791,2026-12-21,2026-12-21T19:00Z,87,2330,Notre Dame,Le Moyne,False,False,,2,post,81.0,66.0,South Bend,IN
+401928628,2026-12-21,2026-12-21T20:00Z,2623,82,Missouri St,UIC,False,False,,2,post,49.0,71.0,Springfield,MO
+401921016,2026-12-21,2026-12-21T20:00Z,140,2565,Kansas City,SIUE,False,False,,2,in,,,Kansas City,MO
+401919027,2026-12-21,2026-12-21T20:00Z,5,2427,UAB,UNC Asheville,False,False,,2,post,65.0,55.0,Birmingham,AL
+401911343,2026-12-21,2026-12-21T20:00Z,2005,2198,Air Force,E Kentucky,False,False,,2,in,,,Colorado Springs,CO
+401925735,2026-12-21,2026-12-21T21:00Z,130,2174,Michigan,Detroit Mercy,False,False,,2,in,,,Ann Arbor,MI
+401917677,2026-12-21,2026-12-21T21:00Z,202,2539,Tulsa,San Francisco,True,False,Texas Legends Classic,2,in,,,Frisco,TX
 401921829,2026-12-21,2026-12-21T22:00Z,238,270,Vanderbilt,Milwaukee,False,False,,2,pre,,,Nashville,TN
-401917583,2026-12-21,2026-12-21T22:30Z,68,2541,Boise St,Santa Clara,True,False,,2,pre,,,San Juan Capistrano,CA
+401917583,2026-12-21,2026-12-21T22:30Z,2541,68,Santa Clara,Boise St,True,False,,2,pre,,,San Juan Capistrano,CA
 401920408,2026-12-21,2026-12-21T23:00Z,259,2678,Virginia Tech,VMI,False,False,,2,pre,,,Blacksburg,VA
 401920347,2026-12-21,2026-12-21T23:00Z,2509,2856,Purdue,CA Baptist,False,False,,2,pre,,,West Lafayette,IN
 401909781,2026-12-21,2026-12-21T23:00Z,66,2464,Iowa State,N Arizona,False,False,,2,pre,,,Ames,IA
@@ -2125,6 +2125,7 @@ game_id,date,start,home_id,away_id,home_name,away_name,neutral,conf_game,notes,s
 401909692,2026-12-21,2026-12-22T00:00Z,150,2641,Duke,Texas Tech,True,False,,2,pre,,,New York,NY
 401906777,2026-12-21,2026-12-22T00:00Z,57,50,Florida,Florida A&M,False,False,,2,pre,,,Gainesville,FL
 401921771,2026-12-21,2026-12-22T00:00Z,277,2569,West Virginia,SC State,False,False,,2,pre,,,Morgantown,WV
+401932058,2026-12-21,2026-12-22T00:00Z,47,2437,Howard,Omaha,True,False,Sun Bowl Invitational - Consolation,2,pre,,,El Paso,TX
 401924943,2026-12-21,2026-12-22T00:00Z,2275,2083,Hofstra,Bucknell,False,False,,2,pre,,,Hempstead,NY
 401924863,2026-12-21,2026-12-22T00:00Z,2492,2514,Pepperdine,Quinnipiac,False,False,,2,pre,,,Malibu,CA
 401924725,2026-12-21,2026-12-22T00:00Z,2405,172,Monmouth,Cornell,False,False,,2,pre,,,West Long Branch,NJ
@@ -2149,12 +2150,13 @@ game_id,date,start,home_id,away_id,home_name,away_name,neutral,conf_game,notes,s
 401913103,2026-12-21,2026-12-22T01:00Z,153,2643,North Carolina,The Citadel,False,False,,2,pre,,,Chapel Hill,NC
 401909805,2026-12-21,2026-12-22T01:00Z,2306,2815,Kansas St,Lindenwood,False,False,,2,pre,,,Manhattan,KS
 401909748,2026-12-21,2026-12-22T02:00Z,12,2459,Arizona,N Illinois,False,False,,2,pre,,,Tucson,AZ
+401932059,2026-12-21,2026-12-22T02:00Z,2638,2309,UTEP,Kent State,False,False,Sun Bowl Invitational - Championship,2,pre,,,El Paso,TX
 401922517,2026-12-21,2026-12-22T02:00Z,2287,2057,Illinois St,Belmont,False,True,,2,pre,,,Normal,IL
 401919013,2026-12-22,2026-12-22T17:00Z,2655,98,Tulane,Western KY,True,False,,2,pre,,,Sunrise,FL
 401918460,2026-12-22,2026-12-22T17:00Z,2729,324,William & Mary,Coastal,False,False,,2,pre,,,Williamsburg,VA
 401911387,2026-12-22,2026-12-22T17:00Z,85,2127,IU Indy,Charleston So,False,False,,2,pre,,,Indianapolis,IN
-401923314,2026-12-22,2026-12-22T18:00Z,160,2217,New Hampshire,Fairfield,False,False,,2,pre,,,Durham,NH
 401921807,2026-12-22,2026-12-22T18:00Z,96,2529,Kentucky,Sacred Heart,False,False,,2,pre,,,Lexington,KY
+401923314,2026-12-22,2026-12-22T18:00Z,160,2217,New Hampshire,Fairfield,False,False,,2,pre,,,Durham,NH
 401921759,2026-12-22,2026-12-22T18:00Z,2116,119,UCF,Towson,False,False,,2,pre,,,Orlando,FL
 401918965,2026-12-22,2026-12-22T18:00Z,152,2010,NC State,Alabama A&M,False,False,,2,pre,,,Raleigh,NC
 401925778,2026-12-22,2026-12-22T19:00Z,2166,2630,Davidson,UT Martin,False,False,,2,pre,,,Davidson,NC
@@ -2173,8 +2175,8 @@ game_id,date,start,home_id,away_id,home_name,away_name,neutral,conf_game,notes,s
 401909736,2026-12-22,2026-12-22T21:00Z,154,2506,Wake Forest,Presbyterian,False,False,,2,pre,,,Winston-Salem,NC
 401909724,2026-12-22,2026-12-22T21:00Z,183,2066,Syracuse,Binghamton,False,False,,2,pre,,,Syracuse,NY
 401917587,2026-12-22,2026-12-22T22:00Z,299,2501,Long Beach St,Portland,False,False,,2,pre,,,Long Beach,CA
-401925759,2026-12-22,2026-12-22T23:00Z,127,2473,Michigan St,Oakland,False,False,,2,pre,,,East Lansing,MI
 401921813,2026-12-22,2026-12-22T23:00Z,99,309,LSU,Louisiana,False,False,,2,pre,,,Baton Rouge,LA
+401925759,2026-12-22,2026-12-22T23:00Z,127,2473,Michigan St,Oakland,False,False,,2,pre,,,East Lansing,MI
 401909794,2026-12-22,2026-12-22T23:00Z,2305,282,Kansas,Indiana St,False,False,,2,pre,,,Lawrence,KS
 401925903,2026-12-22,2026-12-22T23:00Z,2182,2450,Drexel,Norfolk St,False,False,,2,pre,,,Philadelphia,PA
 401921164,2026-12-22,2026-12-22T23:00Z,2429,2448,Charlotte,NC A&T,False,False,,2,pre,,,Charlotte,NC
@@ -2214,9 +2216,9 @@ game_id,date,start,home_id,away_id,home_name,away_name,neutral,conf_game,notes,s
 401920804,2026-12-22,2026-12-23T01:30Z,2,2329,Auburn,Lehigh,False,False,,2,pre,,,Auburn,AL
 401920574,2026-12-22,2026-12-23T01:30Z,2752,156,Xavier,Creighton,False,True,,2,pre,,,Cincinnati,OH
 401906813,2026-12-22,2026-12-23T01:30Z,2567,201,SMU,Oklahoma,False,False,,2,pre,,,Dallas,TX
-401921745,2026-12-22,2026-12-23T02:00Z,252,2325,BYU,La Salle,False,False,,2,pre,,,Provo,UT
 401922520,2026-12-22,2026-12-23T02:00Z,2674,339,Valparaiso,Evansville,False,True,,2,pre,,,Valparaiso,IN
 401921762,2026-12-22,2026-12-23T02:00Z,254,253,Utah,Southern Utah,False,False,,2,pre,,,Salt Lake City,UT
+401921745,2026-12-22,2026-12-23T02:00Z,252,2325,BYU,La Salle,False,False,,2,pre,,,Provo,UT
 401917585,2026-12-22,2026-12-23T02:00Z,2608,108,Saint Mary's,Harvard,False,False,,2,pre,,,Moraga,CA
 401926775,2026-12-22,2026-12-23T03:00Z,30,2711,USC,W Michigan,False,False,,2,pre,,,Los Angeles,CA
 401920725,2026-12-22,2026-12-23T03:00Z,331,265,E Washington,Washington St,True,False,,2,pre,,,Spokane,WA
