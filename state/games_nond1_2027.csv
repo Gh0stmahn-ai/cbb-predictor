@@ -514,3 +514,7 @@ game_id,season,date,home_id,away_id,home_name,away_name,home_pts,away_pts,neutra
 401926738,2027,2026-12-19,2630,3134,UT Martin,Champ Chrstn,125.0,35.0,False,False,
 401924748,2027,2026-12-19,43,2990,Yale,St Joseph BKN,100.0,50.0,False,False,
 401920302,2027,2026-12-19,2463,3167,CSU Northridge,La Sierra,123.0,65.0,False,False,
+401920928,2027,2026-12-20,116,3164,Mount St Marys,Central Penn,122.0,37.0,False,False,
+401920756,2027,2026-12-20,2754,2062,Youngstown St,Bethany (WV),104.0,71.0,False,False,
+401926014,2027,2026-12-20,2393,2370,MTSU,UT Southern,97.0,49.0,False,False,
+401925891,2027,2026-12-20,2458,2518,N Colorado,Regis U,92.0,44.0,False,False,
