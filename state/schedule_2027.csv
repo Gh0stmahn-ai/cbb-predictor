@@ -2152,19 +2152,19 @@ game_id,date,start,home_id,away_id,home_name,away_name,neutral,conf_game,notes,s
 401909748,2026-12-21,2026-12-22T02:00Z,12,2459,Arizona,N Illinois,False,False,,2,pre,,,Tucson,AZ
 401932059,2026-12-21,2026-12-22T02:00Z,2638,2309,UTEP,Kent State,False,False,Sun Bowl Invitational - Championship,2,pre,,,El Paso,TX
 401922517,2026-12-21,2026-12-22T02:00Z,2287,2057,Illinois St,Belmont,False,True,,2,pre,,,Normal,IL
-401919013,2026-12-22,2026-12-22T17:00Z,2655,98,Tulane,Western KY,True,False,,2,pre,,,Sunrise,FL
-401918460,2026-12-22,2026-12-22T17:00Z,2729,324,William & Mary,Coastal,False,False,,2,pre,,,Williamsburg,VA
-401911387,2026-12-22,2026-12-22T17:00Z,85,2127,IU Indy,Charleston So,False,False,,2,pre,,,Indianapolis,IN
-401921807,2026-12-22,2026-12-22T18:00Z,96,2529,Kentucky,Sacred Heart,False,False,,2,pre,,,Lexington,KY
-401923314,2026-12-22,2026-12-22T18:00Z,160,2217,New Hampshire,Fairfield,False,False,,2,pre,,,Durham,NH
-401921759,2026-12-22,2026-12-22T18:00Z,2116,119,UCF,Towson,False,False,,2,pre,,,Orlando,FL
-401918965,2026-12-22,2026-12-22T18:00Z,152,2010,NC State,Alabama A&M,False,False,,2,pre,,,Raleigh,NC
-401925778,2026-12-22,2026-12-22T19:00Z,2166,2630,Davidson,UT Martin,False,False,,2,pre,,,Davidson,NC
-401921103,2026-12-22,2026-12-22T19:00Z,242,2640,Rice,Texas Southern,False,False,,2,pre,,,Houston,TX
-401918082,2026-12-22,2026-12-22T19:00Z,228,2142,Clemson,Colgate,False,False,,2,pre,,,Clemson,SC
-401925635,2026-12-22,2026-12-22T20:00Z,256,2154,James Madison,Coppin St,False,False,,2,pre,,,Harrisonburg,VA
-401921040,2026-12-22,2026-12-22T20:00Z,2348,2296,Louisiana Tech,Jackson St,False,False,,2,pre,,,Ruston,LA
-401909769,2026-12-22,2026-12-22T20:00Z,38,155,Colorado,North Dakota,False,False,,2,pre,,,Boulder,CO
+401919013,2026-12-22,2026-12-22T17:00Z,2655,98,Tulane,Western KY,True,False,,2,post,88.0,93.0,Sunrise,FL
+401918460,2026-12-22,2026-12-22T17:00Z,2729,324,William & Mary,Coastal,False,False,,2,post,88.0,80.0,Williamsburg,VA
+401911387,2026-12-22,2026-12-22T17:00Z,85,2127,IU Indy,Charleston So,False,False,,2,post,98.0,78.0,Indianapolis,IN
+401921807,2026-12-22,2026-12-22T18:00Z,96,2529,Kentucky,Sacred Heart,False,False,,2,post,91.0,66.0,Lexington,KY
+401923314,2026-12-22,2026-12-22T18:00Z,160,2217,New Hampshire,Fairfield,False,False,,2,post,66.0,70.0,Durham,NH
+401921759,2026-12-22,2026-12-22T18:00Z,2116,119,UCF,Towson,False,False,,2,post,83.0,48.0,Orlando,FL
+401918965,2026-12-22,2026-12-22T18:00Z,152,2010,NC State,Alabama A&M,False,False,,2,post,88.0,42.0,Raleigh,NC
+401925778,2026-12-22,2026-12-22T19:00Z,2166,2630,Davidson,UT Martin,False,False,,2,in,,,Davidson,NC
+401921103,2026-12-22,2026-12-22T19:00Z,242,2640,Rice,Texas Southern,False,False,,2,in,,,Houston,TX
+401918082,2026-12-22,2026-12-22T19:00Z,228,2142,Clemson,Colgate,False,False,,2,in,,,Clemson,SC
+401925635,2026-12-22,2026-12-22T20:00Z,256,2154,James Madison,Coppin St,False,False,,2,in,,,Harrisonburg,VA
+401921040,2026-12-22,2026-12-22T20:00Z,2348,2296,Louisiana Tech,Jackson St,False,False,,2,in,,,Ruston,LA
+401909769,2026-12-22,2026-12-22T20:00Z,38,155,Colorado,North Dakota,False,False,,2,in,,,Boulder,CO
 401926139,2026-12-22,2026-12-22T21:00Z,26,27,UCLA,UC Riverside,False,False,,2,pre,,,Los Angeles,CA
 401929376,2026-12-22,2026-12-22T21:00Z,145,2572,Ole Miss,Southern Miss,True,False,,2,pre,,,Biloxi,MS
 401925844,2026-12-22,2026-12-22T21:00Z,2335,2379,Liberty,MD Eastern,False,False,,2,pre,,,Lynchburg,VA
