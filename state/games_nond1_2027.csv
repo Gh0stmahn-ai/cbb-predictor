@@ -530,3 +530,7 @@ game_id,season,date,home_id,away_id,home_name,away_name,home_pts,away_pts,neutra
 401929051,2027,2026-12-21,2710,3107,W Illinois,East West,112.0,71.0,False,False,
 401920950,2027,2026-12-21,2199,126822,E Michigan,Grace Chrstn,101.0,34.0,False,False,
 401926791,2027,2026-12-21,338,2890,Kennesaw St,Reinhardt,118.0,50.0,False,False,
+401929291,2027,2026-12-21,88,134850,S Indiana,Wright St-Lake,107.0,62.0,False,False,
+401920438,2027,2026-12-21,3084,130183,Utah Valley,Justice,101.0,52.0,False,False,
+401942284,2027,2026-12-21,166,131646,New Mexico St,Nelson AIC,121.0,56.0,False,False,
+401922036,2027,2026-12-21,149,531,Montana,Providence-MT,97.0,52.0,False,False,
