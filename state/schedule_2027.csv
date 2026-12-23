@@ -2227,8 +2227,8 @@ game_id,date,start,home_id,away_id,home_name,away_name,neutral,conf_game,notes,s
 401917586,2026-12-22,2026-12-23T03:00Z,16,279,Sacramento St,Pacific,False,False,,2,pre,,,Sacramento,CA
 401911529,2026-12-22,2026-12-23T03:00Z,2547,302,Seattle U,UC Davis,False,False,,2,pre,,,Seattle,WA
 401925666,2026-12-22,2026-12-23T04:59Z,62,2011,Hawai'i,Alabama St,False,False,,2,pre,,,Honolulu,HI
-401920874,2026-12-23,2026-12-23T18:00Z,2681,2885,Wagner,NJIT,False,False,,2,pre,,,Staten Island,NY
-401928827,2026-12-23,2026-12-23T19:00Z,2523,195,Robert Morris,Ohio,False,False,,2,pre,,,Moon Township,PA
+401920874,2026-12-23,2026-12-23T18:00Z,2681,2885,Wagner,NJIT,False,False,,2,in,,,Staten Island,NY
+401928827,2026-12-23,2026-12-23T19:00Z,2523,195,Robert Morris,Ohio,False,False,,2,in,,,Moon Township,PA
 401920578,2026-12-23,2026-12-23T20:00Z,41,46,UConn,Georgetown,False,True,,2,pre,,,Hartford,CT
 401929173,2026-12-23,2026-12-23T20:30Z,68,167,Boise St,New Mexico,True,False,,2,pre,,,San Juan Capistrano,CA
 401920576,2026-12-23,2026-12-23T23:00Z,2086,269,Butler,Marquette,False,True,,2,pre,,,Indianapolis,IN
