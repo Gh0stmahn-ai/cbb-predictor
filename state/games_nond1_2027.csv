@@ -544,3 +544,5 @@ game_id,season,date,home_id,away_id,home_name,away_name,home_pts,away_pts,neutra
 401926072,2027,2026-12-22,2197,3107,E Illinois,East West,112.0,42.0,False,False,
 401925885,2027,2026-12-22,147,2465,Montana St,Northwest U,115.0,50.0,False,False,
 401920295,2027,2026-12-22,2239,134743,Fullerton,Grace (CA),108.0,44.0,False,False,
+401929446,2027,2026-12-22,2032,3168,Arkansas St,Crowley Ridge,101.0,50.0,False,False,
+401929402,2027,2026-12-22,198,3079,Oral Roberts,Cent Baptist,105.0,57.0,False,False,
