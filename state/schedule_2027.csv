@@ -2249,14 +2249,14 @@ game_id,date,start,home_id,away_id,home_name,away_name,neutral,conf_game,notes,s
 401924726,2026-12-28,2026-12-29T03:00Z,264,172,Washington,Cornell,False,False,,2,pre,,,Seattle,WA
 401922521,2026-12-29,2026-12-29T05:00Z,282,2181,Indiana St,Drake,False,True,,2,pre,,,Terre Haute,IN
 401918095,2026-12-29,2026-12-29T17:00Z,228,258,Clemson,Virginia,False,True,,2,pre,,,Clemson,SC
+401925102,2026-12-29,2026-12-29T19:00Z,248,357,Houston,Texas A&M-CC,False,False,,2,pre,,,Houston,TX
 401920361,2026-12-29,2026-12-29T19:00Z,2803,108,Bryant,Harvard,False,False,,2,pre,,,Smithfield,RI
 401919855,2026-12-29,2026-12-29T19:00Z,159,284,Dartmouth,Stonehill,False,False,,2,pre,,,Hanover,NH
 401919046,2026-12-29,2026-12-29T19:00Z,197,2277,Oklahoma St,Hou Christian,False,False,,2,pre,,,Stillwater,OK
-401925102,2026-12-29,2026-12-29T21:00Z,248,357,Houston,Texas A&M-CC,False,False,,2,pre,,,Houston,TX
-401921824,2026-12-29,2026-12-29T21:00Z,2579,2569,South Carolina,SC State,False,False,,2,pre,,,Columbia,SC
 401921752,2026-12-29,2026-12-29T22:00Z,2132,2065,Cincinnati,Bethune,False,False,,2,pre,,,Cincinnati,OH
 401906778,2026-12-29,2026-12-29T23:00Z,57,112358,Florida,Long Island,False,False,,2,pre,,,Gainesville,FL
 401926137,2026-12-29,2026-12-29T23:00Z,164,2169,Rutgers,Delaware St,False,False,,2,pre,,,Piscataway,NJ
+401921824,2026-12-29,2026-12-29T23:00Z,2579,2569,South Carolina,SC State,False,False,,2,pre,,,Columbia,SC
 401921092,2026-12-29,2026-12-29T23:00Z,2378,2154,UMBC,Coppin St,False,False,,2,pre,,,Baltimore,MD
 401918093,2026-12-29,2026-12-29T23:00Z,52,183,Florida St,Syracuse,False,True,,2,pre,,,Tallahassee,FL
 401911318,2026-12-29,2026-12-29T23:00Z,225,311,Brown,Maine,False,False,,2,pre,,,Providence,RI
