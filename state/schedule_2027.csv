@@ -2247,7 +2247,6 @@ game_id,date,start,home_id,away_id,home_name,away_name,neutral,conf_game,notes,s
 401906814,2026-12-28,2026-12-29T01:00Z,201,2433,Oklahoma,UL Monroe,False,False,,2,pre,,,Norman,OK
 401909749,2026-12-28,2026-12-29T02:00Z,12,2916,Arizona,Incarnate Word,False,False,,2,pre,,,Tucson,AZ
 401924726,2026-12-28,2026-12-29T03:00Z,264,172,Washington,Cornell,False,False,,2,pre,,,Seattle,WA
-401922521,2026-12-29,2026-12-29T05:00Z,282,2181,Indiana St,Drake,False,True,,2,pre,,,Terre Haute,IN
 401918095,2026-12-29,2026-12-29T17:00Z,228,258,Clemson,Virginia,False,True,,2,pre,,,Clemson,SC
 401925102,2026-12-29,2026-12-29T19:00Z,248,357,Houston,Texas A&M-CC,False,False,,2,pre,,,Houston,TX
 401920361,2026-12-29,2026-12-29T19:00Z,2803,108,Bryant,Harvard,False,False,,2,pre,,,Smithfield,RI
@@ -2268,6 +2267,7 @@ game_id,date,start,home_id,away_id,home_name,away_name,neutral,conf_game,notes,s
 401924864,2026-12-29,2026-12-30T00:00Z,2520,2514,Rider,Quinnipiac,False,True,,2,pre,,,Lawrenceville,NJ
 401924767,2026-12-29,2026-12-30T00:00Z,2217,2561,Fairfield,Siena,False,True,,2,pre,,,Fairfield,CT
 401922524,2026-12-29,2026-12-30T00:00Z,2057,2460,Belmont,Northern Iowa,False,True,,2,pre,,,Nashville,TN
+401922521,2026-12-29,2026-12-30T00:00Z,282,2181,Indiana St,Drake,False,True,,2,pre,,,Terre Haute,IN
 401921196,2026-12-29,2026-12-30T00:00Z,2771,314,Merrimack,Iona,False,True,,2,pre,,,North Andover,MA
 401920929,2026-12-29,2026-12-30T00:00Z,116,2368,Mount St Marys,Marist,False,True,,2,pre,,,Emmitsburg,MD
 401911067,2026-12-29,2026-12-30T00:00Z,113,2006,UMass,Akron,False,True,,2,pre,,,Amherst,MA
