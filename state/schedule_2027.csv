@@ -2571,13 +2571,13 @@ game_id,date,start,home_id,away_id,home_name,away_name,neutral,conf_game,notes,s
 401919768,2027-01-04,2027-01-05T00:00Z,284,161,Stonehill,FDU,False,True,,2,pre,,,South Easton,MA
 401919597,2027-01-04,2027-01-05T00:00Z,2115,2681,C Connecticut,Wagner,False,True,,2,pre,,,New Britain,CT
 401911319,2027-01-04,2027-01-05T00:00Z,43,225,Yale,Brown,False,True,,2,pre,,,New Haven,CT
-401925646,2027-01-04,2027-01-05T00:30Z,2010,2400,Alabama A&M,Miss Valley St,False,True,,2,pre,,,Huntsville,AL
 401925071,2027-01-04,2027-01-05T00:30Z,2447,2466,Nicholls,N'Western St,False,True,,2,pre,,,Thibodaux,LA
 401925036,2027-01-04,2027-01-05T00:30Z,2377,2617,McNeese,SF Austin,False,True,,2,pre,,,Lake Charles,LA
 401922531,2027-01-04,2027-01-05T00:30Z,71,93,Bradley,Murray St,False,True,,2,pre,,,Peoria,IL
 401920989,2027-01-04,2027-01-05T00:30Z,2837,2443,East Texas A&M,LSU N Orleans,False,True,,2,pre,,,Commerce,TX
 401926123,2027-01-04,2027-01-05T01:00Z,2504,2582,Prairie View,Southern,False,True,,2,pre,,,Prairie View,TX
 401924960,2027-01-04,2027-01-05T01:00Z,357,2277,Texas A&M-CC,Hou Christian,False,True,,2,pre,,,Corpus Christi,TX
+401925646,2027-01-04,2027-01-05T01:30Z,2010,2400,Alabama A&M,Miss Valley St,False,True,,2,pre,,,Huntsville,AL
 401921904,2027-01-05,2027-01-05T23:00Z,164,26,Rutgers,UCLA,False,True,,2,pre,,,Piscataway,NJ
 401922780,2027-01-05,2027-01-05T23:00Z,277,197,West Virginia,Oklahoma St,False,True,,2,pre,,,Morgantown,WV
 401921902,2027-01-05,2027-01-05T23:30Z,127,264,Michigan St,Washington,False,True,,2,pre,,,East Lansing,MI
