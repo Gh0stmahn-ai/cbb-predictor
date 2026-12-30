@@ -2401,7 +2401,6 @@ game_id,date,start,home_id,away_id,home_name,away_name,neutral,conf_game,notes,s
 401925845,2027-01-02,2027-01-02T05:00Z,2415,2379,Morgan St,MD Eastern,False,True,,2,pre,,,Baltimore,MD
 401922769,2027-01-02,2027-01-02T17:00Z,66,12,Iowa State,Arizona,False,True,,2,pre,,,Ames,IA
 401922774,2027-01-02,2027-01-02T17:00Z,2132,2641,Cincinnati,Texas Tech,False,True,,2,pre,,,Cincinnati,OH
-401902306,2027-01-02,2027-01-02T17:00Z,201,96,Oklahoma,Kentucky,False,True,,2,pre,,,Norman,OK
 401922772,2027-01-02,2027-01-02T17:00Z,239,2306,Baylor,Kansas St,False,True,,2,pre,,,Waco,TX
 401921898,2027-01-02,2027-01-02T17:00Z,2509,164,Purdue,Rutgers,False,True,,2,pre,,,West Lafayette,IN
 401921893,2027-01-02,2027-01-02T17:00Z,2294,194,Iowa,Ohio State,False,True,,2,pre,,,Iowa City,IA
@@ -2463,6 +2462,7 @@ game_id,date,start,home_id,away_id,home_name,away_name,neutral,conf_game,notes,s
 401918106,2027-01-02,2027-01-02T20:30Z,154,259,Wake Forest,Virginia Tech,False,True,,2,pre,,,Winston-Salem,NC
 401905608,2027-01-02,2027-01-02T20:30Z,2534,2229,Sam Houston,FIU,False,True,,2,pre,,,Huntsville,TX
 401921896,2027-01-02,2027-01-02T20:45Z,158,127,Nebraska,Michigan St,False,True,,2,pre,,,Lincoln,NE
+401902306,2027-01-02,2027-01-02T21:00Z,201,96,Oklahoma,Kentucky,False,True,,2,pre,,,Norman,OK
 401927637,2027-01-02,2027-01-02T21:00Z,5,151,UAB,East Carolina,False,True,,2,pre,,,Birmingham,AL
 401927222,2027-01-02,2027-01-02T21:00Z,139,179,Saint Louis,St Bonaventure,False,True,,2,pre,,,St. Louis,MO
 401927221,2027-01-02,2027-01-02T21:00Z,45,2603,G Washington,Saint Joseph's,False,True,,2,pre,,,Washington,DC
