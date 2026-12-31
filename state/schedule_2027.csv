@@ -2345,22 +2345,22 @@ game_id,date,start,home_id,away_id,home_name,away_name,neutral,conf_game,notes,s
 401911577,2026-12-30,2026-12-31T02:00Z,2630,2413,UT Martin,Morehead St,False,True,,2,pre,,,Martin,TN
 401911563,2026-12-30,2026-12-31T02:00Z,2565,2815,SIUE,Lindenwood,False,True,Holiday Hoops Classic,2,pre,,,Edwardsville,IL
 401927749,2026-12-30,2026-12-31T02:30Z,235,151,Memphis,East Carolina,False,True,,2,pre,,,Memphis,TN
-401911960,2026-12-31,2026-12-31T18:00Z,2247,2572,Georgia St,Southern Miss,False,True,,2,pre,,,Atlanta,GA
-401911957,2026-12-31,2026-12-31T18:00Z,2026,2653,App State,Troy,False,True,,2,pre,,,Boone,NC
-401905212,2026-12-31,2026-12-31T18:00Z,2619,2405,Stony Brook,Monmouth,False,True,,2,pre,,,Stony Brook,NY
-401921113,2026-12-31,2026-12-31T19:00Z,91,2453,Bellarmine,North Alabama,False,False,,2,pre,,,Louisville,KY
-401917960,2026-12-31,2026-12-31T19:00Z,2511,2046,Queens,Austin Peay,False,False,,2,pre,,,Charlotte,NC
-401917947,2026-12-31,2026-12-31T19:00Z,2110,526,C Arkansas,FGCU,False,False,,2,pre,,,Conway,AR
-401911963,2026-12-31,2026-12-31T19:00Z,295,2433,Old Dominion,UL Monroe,False,True,,2,pre,,,Norfolk,VA
-401911961,2026-12-31,2026-12-31T19:00Z,256,2032,James Madison,Arkansas St,False,True,,2,pre,,,Harrisonburg,VA
-401905215,2026-12-31,2026-12-31T19:00Z,350,2097,UNC Wilmington,Campbell,False,True,,2,pre,,,Wilmington,NC
-401905214,2026-12-31,2026-12-31T19:00Z,2210,2448,Elon,NC A&T,False,True,,2,pre,,,Elon,NC
-401905213,2026-12-31,2026-12-31T19:00Z,2729,2182,William & Mary,Drexel,False,True,,2,pre,,,Williamsburg,VA
-401920885,2026-12-31,2026-12-31T20:00Z,250,294,UT Arlington,Jacksonville,False,False,,2,pre,,,Arlington,TX
-401917911,2026-12-31,2026-12-31T20:00Z,288,2698,Lipscomb,West Georgia,False,False,,2,pre,,,Nashville,TN
-401911959,2026-12-31,2026-12-31T20:00Z,290,309,GA Southern,Louisiana,False,True,,2,pre,,,Statesboro,GA
-401911958,2026-12-31,2026-12-31T20:00Z,324,2348,Coastal,Louisiana Tech,False,True,,2,pre,,,Conway,SC
-401905606,2026-12-31,2026-12-31T20:30Z,2534,2623,Sam Houston,Missouri St,False,True,,2,pre,,,Huntsville,TX
+401911960,2026-12-31,2026-12-31T18:00Z,2247,2572,Georgia St,Southern Miss,False,True,,2,post,82.0,64.0,Atlanta,GA
+401911957,2026-12-31,2026-12-31T18:00Z,2026,2653,App State,Troy,False,True,,2,post,75.0,85.0,Boone,NC
+401905212,2026-12-31,2026-12-31T18:00Z,2619,2405,Stony Brook,Monmouth,False,True,,2,post,56.0,54.0,Stony Brook,NY
+401921113,2026-12-31,2026-12-31T19:00Z,91,2453,Bellarmine,North Alabama,False,False,,2,in,,,Louisville,KY
+401917960,2026-12-31,2026-12-31T19:00Z,2511,2046,Queens,Austin Peay,False,False,,2,in,,,Charlotte,NC
+401917947,2026-12-31,2026-12-31T19:00Z,2110,526,C Arkansas,FGCU,False,False,,2,in,,,Conway,AR
+401911963,2026-12-31,2026-12-31T19:00Z,295,2433,Old Dominion,UL Monroe,False,True,,2,in,,,Norfolk,VA
+401911961,2026-12-31,2026-12-31T19:00Z,256,2032,James Madison,Arkansas St,False,True,,2,in,,,Harrisonburg,VA
+401905215,2026-12-31,2026-12-31T19:00Z,350,2097,UNC Wilmington,Campbell,False,True,,2,in,,,Wilmington,NC
+401905214,2026-12-31,2026-12-31T19:00Z,2210,2448,Elon,NC A&T,False,True,,2,in,,,Elon,NC
+401905213,2026-12-31,2026-12-31T19:00Z,2729,2182,William & Mary,Drexel,False,True,,2,in,,,Williamsburg,VA
+401920885,2026-12-31,2026-12-31T20:00Z,250,294,UT Arlington,Jacksonville,False,False,,2,in,,,Arlington,TX
+401917911,2026-12-31,2026-12-31T20:00Z,288,2698,Lipscomb,West Georgia,False,False,,2,in,,,Nashville,TN
+401911959,2026-12-31,2026-12-31T20:00Z,290,309,GA Southern,Louisiana,False,True,,2,in,,,Statesboro,GA
+401911958,2026-12-31,2026-12-31T20:00Z,324,2348,Coastal,Louisiana Tech,False,True,,2,in,,,Conway,SC
+401905606,2026-12-31,2026-12-31T20:30Z,2534,2623,Sam Houston,Missouri St,False,True,,2,in,,,Huntsville,TX
 401922259,2026-12-31,2026-12-31T21:00Z,2697,2198,West Florida,E Kentucky,False,False,,2,pre,,,Pensacola,FL
 401917975,2026-12-31,2026-12-31T21:00Z,2000,2454,Abilene Chrstn,North Florida,False,False,,2,pre,,,Abilene,TX
 401917391,2026-12-31,2026-12-31T21:00Z,16,2463,Sacramento St,CSU Northridge,False,True,,2,pre,,,Sacramento,CA
