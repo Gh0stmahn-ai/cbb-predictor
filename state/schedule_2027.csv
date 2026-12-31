@@ -2601,13 +2601,13 @@ game_id,date,start,home_id,away_id,home_name,away_name,neutral,conf_game,notes,s
 401922532,2027-01-05,2027-01-06T00:30Z,2181,2057,Drake,Belmont,False,True,,2,pre,,,Des Moines,IA
 401921901,2027-01-05,2027-01-06T01:00Z,120,30,Maryland,USC,False,True,,2,pre,,,College Park,MD
 401922777,2027-01-05,2027-01-06T01:00Z,2628,9,TCU,Arizona St,False,True,,2,pre,,,Fort Worth,TX
-401922535,2027-01-05,2027-01-06T01:00Z,339,282,Evansville,Indiana St,False,True,,2,pre,,,Evansville,IN
 401920589,2027-01-05,2027-01-06T01:00Z,269,2507,Marquette,Providence,False,True,,2,pre,,,Milwaukee,WI
 401922778,2027-01-05,2027-01-06T01:30Z,2306,248,Kansas St,Houston,False,True,,2,pre,,,Manhattan,KS
 401911480,2027-01-05,2027-01-06T01:30Z,2005,23,Air Force,San José St,False,True,,2,pre,,,Colorado Springs,CO
 401921900,2027-01-05,2027-01-06T02:00Z,356,2509,Illinois,Purdue,False,True,,2,pre,,,Champaign,IL
 401902317,2027-01-05,2027-01-06T02:00Z,61,251,Georgia,Texas,False,True,,2,pre,,,Athens,GA
 401902316,2027-01-05,2027-01-06T02:00Z,142,245,Missouri,Texas A&M,False,True,,2,pre,,,Columbia,MO
+401922535,2027-01-05,2027-01-06T02:00Z,339,282,Evansville,Indiana St,False,True,,2,pre,,,Evansville,IN
 401918112,2027-01-05,2027-01-06T02:00Z,97,153,Louisville,North Carolina,False,True,,2,pre,,,Louisville,KY
 401918110,2027-01-05,2027-01-06T02:00Z,103,228,Boston College,Clemson,False,True,,2,pre,,,Chestnut Hill,MA
 401911538,2027-01-05,2027-01-06T02:00Z,2638,2751,UTEP,Wyoming,False,True,,2,pre,,,El Paso,TX
