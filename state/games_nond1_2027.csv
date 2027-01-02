@@ -611,3 +611,4 @@ game_id,season,date,home_id,away_id,home_name,away_name,home_pts,away_pts,neutra
 401929398,2027,2026-12-31,2437,123350,Omaha,Park U Gilbert,93.0,73.0,False,False,
 401929393,2027,2026-12-31,2449,507,N Dakota St,Concordia (NE),83.0,65.0,False,False,
 401929147,2027,2026-12-31,21,109670,San Diego St,Life Pacific,99.0,67.0,False,False,
+401929294,2027,2027-01-01,328,224,Utah State,Westminster UT,87.0,57.0,False,False,

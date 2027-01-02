@@ -2411,6 +2411,7 @@ game_id,date,start,home_id,away_id,home_name,away_name,neutral,conf_game,notes,s
 401902308,2027-01-02,2027-01-02T18:00Z,145,61,Ole Miss,Georgia,False,True,,2,pre,,,Oxford,MS
 401920781,2027-01-02,2027-01-02T18:00Z,322,2142,Lafayette,Colgate,False,True,,2,pre,,,Easton,PA
 401919835,2027-01-02,2027-01-02T18:00Z,2441,2385,New Haven,Mercyhurst,False,True,,2,pre,,,West Haven,CT
+401919793,2027-01-02,2027-01-02T18:00Z,112358,2330,Long Island,Le Moyne,False,True,,2,pre,,,Brooklyn,NY
 401918104,2027-01-02,2027-01-02T18:00Z,152,228,NC State,Clemson,False,True,,2,pre,,,Raleigh,NC
 401913274,2027-01-02,2027-01-02T18:00Z,2378,2885,UMBC,NJIT,False,True,,2,pre,,,Baltimore,MD
 401911967,2027-01-02,2027-01-02T18:00Z,2247,309,Georgia St,Louisiana,False,True,,2,pre,,,Atlanta,GA
@@ -2434,7 +2435,6 @@ game_id,date,start,home_id,away_id,home_name,away_name,neutral,conf_game,notes,s
 401921249,2027-01-02,2027-01-02T19:00Z,2426,2083,Navy,Bucknell,False,True,,2,pre,,,Annapolis,MD
 401920584,2027-01-02,2027-01-02T19:00Z,305,2507,DePaul,Providence,False,True,,2,pre,,,Chicago,IL
 401919856,2027-01-02,2027-01-02T19:00Z,284,2681,Stonehill,Wagner,False,True,,2,pre,,,South Easton,MA
-401919793,2027-01-02,2027-01-02T19:00Z,112358,2330,Long Island,Le Moyne,False,True,,2,pre,,,Brooklyn,NY
 401919596,2027-01-02,2027-01-02T19:00Z,2130,2115,Chicago St,C Connecticut,False,True,,2,pre,,,Chicago,IL
 401917961,2027-01-02,2027-01-02T19:00Z,2697,2046,West Florida,Austin Peay,False,False,,2,pre,,,Pensacola,FL
 401917912,2027-01-02,2027-01-02T19:00Z,91,2698,Bellarmine,West Georgia,False,False,,2,pre,,,Louisville,KY
@@ -2453,7 +2453,6 @@ game_id,date,start,home_id,away_id,home_name,away_name,neutral,conf_game,notes,s
 401905217,2027-01-02,2027-01-02T19:00Z,2275,2619,Hofstra,Stony Brook,False,True,,2,pre,,,Hempstead,NY
 401918100,2027-01-02,2027-01-02T19:15Z,150,25,Duke,California,False,True,,2,pre,,,Durham,NC
 401927216,2027-01-02,2027-01-02T19:30Z,2166,2168,Davidson,Dayton,False,True,,2,pre,,,Davidson,NC
-401925668,2027-01-02,2027-01-02T20:00Z,2011,2400,Alabama St,Miss Valley St,False,True,,2,pre,,,Montgomery,AL
 401922530,2027-01-02,2027-01-02T20:00Z,2674,79,Valparaiso,S Illinois,False,True,,2,pre,,,Valparaiso,IN
 401911966,2027-01-02,2027-01-02T20:00Z,290,2572,GA Southern,Southern Miss,False,True,,2,pre,,,Statesboro,GA
 401911074,2027-01-02,2027-01-02T20:00Z,2117,2649,C Michigan,Toledo,False,True,,2,pre,,,Mount Pleasant,MI
@@ -2467,6 +2466,7 @@ game_id,date,start,home_id,away_id,home_name,away_name,neutral,conf_game,notes,s
 401927221,2027-01-02,2027-01-02T21:00Z,45,2603,G Washington,Saint Joseph's,False,True,,2,pre,,,Washington,DC
 401927218,2027-01-02,2027-01-02T21:00Z,2325,2230,La Salle,Fordham,False,True,,2,pre,,,Philadelphia,PA
 401925845,2027-01-02,2027-01-02T21:00Z,2415,2379,Morgan St,MD Eastern,False,True,,2,pre,,,Baltimore,MD
+401925668,2027-01-02,2027-01-02T21:00Z,2011,2400,Alabama St,Miss Valley St,False,True,,2,pre,,,Montgomery,AL
 401922775,2027-01-02,2027-01-02T21:00Z,2116,254,UCF,Utah,False,True,,2,pre,,,Orlando,FL
 401921042,2027-01-02,2027-01-02T21:00Z,2016,2296,Alcorn St,Jackson St,False,True,,2,pre,,,Lorman,MS
 401918107,2027-01-02,2027-01-02T21:00Z,103,153,Boston College,North Carolina,False,True,,2,pre,,,Chestnut Hill,MA
@@ -2481,6 +2481,7 @@ game_id,date,start,home_id,away_id,home_name,away_name,neutral,conf_game,notes,s
 401902303,2027-01-02,2027-01-02T21:00Z,8,142,Arkansas,Missouri,False,True,,2,pre,,,Fayetteville,AR
 401927219,2027-01-02,2027-01-02T21:30Z,227,2244,Rhode Island,George Mason,False,True,,2,pre,,,Kingston,RI
 401925929,2027-01-02,2027-01-02T21:30Z,47,2569,Howard,SC State,False,True,,2,pre,,,Washington,DC
+401925636,2027-01-02,2027-01-02T21:30Z,2154,2169,Coppin St,Delaware St,False,True,,2,pre,,,Baltimore,MD
 401925054,2027-01-02,2027-01-02T21:30Z,2466,2443,N'Western St,LSU N Orleans,False,True,,2,pre,,,Natchitoches,LA
 401924959,2027-01-02,2027-01-02T21:30Z,2277,2916,Hou Christian,Incarnate Word,False,True,,2,pre,,,Houston,TX
 401911699,2027-01-02,2027-01-02T21:30Z,2546,88,SE Missouri,S Indiana,False,True,,2,pre,,,Cape Girardeau,MO
@@ -2489,7 +2490,6 @@ game_id,date,start,home_id,away_id,home_name,away_name,neutral,conf_game,notes,s
 401911548,2027-01-02,2027-01-02T21:30Z,2197,2634,E Illinois,Tennessee St,False,True,,2,pre,,,Charleston,IL
 401928364,2027-01-02,2027-01-02T22:00Z,2640,2582,Texas Southern,Southern,False,True,,2,pre,,,Houston,TX
 401925645,2027-01-02,2027-01-02T22:00Z,2010,2029,Alabama A&M,AR-Pine Bluff,False,True,,2,pre,,,Huntsville,AL
-401925636,2027-01-02,2027-01-02T22:00Z,2154,2169,Coppin St,Delaware St,False,True,,2,pre,,,Baltimore,MD
 401922529,2027-01-02,2027-01-02T22:00Z,2287,282,Illinois St,Indiana St,False,True,,2,pre,,,Normal,IL
 401922229,2027-01-02,2027-01-02T22:00Z,2627,2454,Tarleton St,North Florida,False,False,,2,pre,,,Stephenville,TX
 401921272,2027-01-02,2027-01-02T22:00Z,2352,349,Loyola MD,Army,False,True,,2,pre,,,Baltimore,MD
