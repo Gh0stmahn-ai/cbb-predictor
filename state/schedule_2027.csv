@@ -2458,7 +2458,6 @@ game_id,date,start,home_id,away_id,home_name,away_name,neutral,conf_game,notes,s
 401911074,2027-01-02,2027-01-02T20:00Z,2117,2649,C Michigan,Toledo,False,True,,2,pre,,,Mount Pleasant,MI
 401902304,2027-01-02,2027-01-02T20:30Z,99,2579,LSU,South Carolina,False,True,,2,pre,,,Baton Rouge,LA
 401925719,2027-01-02,2027-01-02T20:30Z,50,2065,Florida A&M,Bethune,False,True,,2,pre,,,Tallahassee,FL
-401918106,2027-01-02,2027-01-02T20:30Z,154,259,Wake Forest,Virginia Tech,False,True,,2,pre,,,Winston-Salem,NC
 401905608,2027-01-02,2027-01-02T20:30Z,2534,2229,Sam Houston,FIU,False,True,,2,pre,,,Huntsville,TX
 401921896,2027-01-02,2027-01-02T20:45Z,158,127,Nebraska,Michigan St,False,True,,2,pre,,,Lincoln,NE
 401902306,2027-01-02,2027-01-02T21:00Z,201,96,Oklahoma,Kentucky,False,True,,2,pre,,,Norman,OK
@@ -2530,6 +2529,7 @@ game_id,date,start,home_id,away_id,home_name,away_name,neutral,conf_game,notes,s
 401911403,2027-01-02,2027-01-03T01:00Z,302,2253,UC Davis,Grand Canyon,False,True,,2,pre,,,Davis,CA
 401911438,2027-01-02,2027-01-03T01:15Z,2751,2440,Wyoming,Nevada,False,True,,2,pre,,,Laramie,WY
 401902307,2027-01-02,2027-01-03T01:30Z,245,2,Texas A&M,Auburn,False,True,,2,pre,,,College Station,TX
+401918106,2027-01-02,2027-01-03T01:30Z,154,259,Wake Forest,Virginia Tech,False,True,,2,pre,,,Winston-Salem,NC
 401917396,2027-01-02,2027-01-03T02:00Z,299,28,Long Beach St,UC San Diego,False,True,,2,pre,,,Long Beach,CA
 401922770,2027-01-02,2027-01-03T03:00Z,9,252,Arizona St,BYU,False,True,,2,pre,,,Tempe,AZ
 401917596,2027-01-02,2027-01-03T03:00Z,2547,2351,Seattle U,LMU,False,True,,2,pre,,,Seattle,WA
